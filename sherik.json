@@ -1,7 +1,9 @@
 {
   "sherik1": {
-    "faol": true,
-    "hammasi_bekor": false
+    "faol": false,
+    "hammasi_bekor": false,
+    "stop": "2026-12-05",
+    "xabar": "Sheriklik uchun rahmat! Hamkorligimiz yakunlandi. Bu dastur endi yangi kalit bermaydi."
   },
   "sherik2": {
     "faol": false,
