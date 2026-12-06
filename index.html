@@ -5434,7 +5434,7 @@ async function exportVideo(){var EO=(window.FQ_EXP&&FQ_EXP.on)?FQ_EXP:null;var t
       while(venc.encodeQueueSize>4){await nextTick();}
       if(f%6===0){$('scrub').value=t;$('tNow').textContent=fmt(t);st.textContent='Video tayyorlanmoqda… '+fmt(t)+' / '+fmt(total);recPanel(t,total);await nextTick();}}
     st.textContent='Yakunlanmoqda…';await venc.flush();if(err)throw err;muxer.finalize();
-    var blob=new Blob([muxer.target.buffer],{type:'video/mp4'});muxer=null;halt();lockUI(false);playLabel();$('scrub').value=0;render(0);finishRecording(blob,'video/mp4');return true;}
+    window.__VBUF=muxer.target.buffer;var blob=new Blob([window.__VBUF],{type:'video/mp4'});muxer=null;halt();lockUI(false);playLabel();$('scrub').value=0;render(0);finishRecording(blob,'video/mp4');return true;}
   catch(e){if(alive()){halt();lockUI(false);playLabel();}setStatus('Videoni tayyorlashda xato: '+(e&&e.message||e)+'. Qayta urinib ko\'ring.');return true;}}
 
 /* ================= the whole soundtrack, scheduled on any audio context (live preview or offline export) ================= */
@@ -5554,7 +5554,7 @@ function finishRecording(blob,type){var ext=type.indexOf('mp4')>=0?'mp4':'webm';
 async function androidSave(blob,name,st){var A=window.VideoraAndroid;st.className='status';st.textContent='Saqlanmoqda… 0%';
   try{if(!A.begin(name,blob.type||'video/mp4'))throw 0;var CH=393216;for(var o=0;o<blob.size;o+=CH){var buf=new Uint8Array(await blob.slice(o,o+CH).arrayBuffer()),bin='';for(var i=0;i<buf.length;i+=8192)bin+=String.fromCharCode.apply(null,buf.subarray(i,i+8192));if(!A.chunk(btoa(bin)))throw 0;st.textContent='Saqlanmoqda… '+Math.min(100,Math.round((o+CH)/blob.size*100))+'%';}
     var where=A.end();if(!where)throw 0;st.className='status done';st.textContent='Saqlandi: '+where;}catch(e){st.className='status';st.textContent='Saqlab bo\'lmadi. Telefonda joy borligini tekshirib, qayta bosing.';}}
-$('saveBtn').onclick=async function(){if(!OUT)return;var st=$('saveStatus');if(window.VideoraDesk&&window.VideoraDesk.saveAs){try{st.className='status';st.textContent='Saqlanmoqda…';var pth=await window.VideoraDesk.saveAs(OUT.name,OUT.name.split('.').pop(),'Video',await OUT.blob.arrayBuffer());st.className=pth?'status done':'status';st.textContent=pth?'Saqlandi: '+pth:'Saqlash bekor qilindi.';}catch(e){st.textContent='Saqlab bo\'lmadi: '+(e&&e.message||e);}return;}if(window.VideoraAndroid){await androidSave(OUT.blob,OUT.name,st);return;}var dl=null;try{dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null;}catch(e){dl=null}
+$('saveBtn').onclick=async function(){if(!OUT)return;var st=$('saveStatus');if(window.VideoraDesk&&window.VideoraDesk.saveAs){try{st.className='status';st.textContent='Saqlanmoqda…';var pth=await window.VideoraDesk.saveAs(OUT.name,OUT.name.split('.').pop(),'Video',(window.__VBUF||await OUT.blob.arrayBuffer()));st.className=pth?'status done':'status';st.textContent=pth?'Saqlandi: '+pth:'Saqlash bekor qilindi.';}catch(e){st.textContent='Saqlab bo\'lmadi: '+(e&&e.message||e);}return;}if(window.VideoraAndroid){await androidSave(OUT.blob,OUT.name,st);return;}var dl=null;try{dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null;}catch(e){dl=null}
   if(!dl){try{var u=URL.createObjectURL(OUT.blob),lk=document.createElement('a');lk.href=u;lk.download=OUT.name;document.body.appendChild(lk);lk.click();lk.remove();setTimeout(function(){URL.revokeObjectURL(u)},60000);st.className='status done';st.textContent='Saqlandi: '+OUT.name;}catch(e){st.className='status';st.textContent='Yuklab bo\'lmadi. Qayta urinib ko\'ring.';}return;}
   try{await dl.save({filename:OUT.name,data:OUT.blob});st.className='status done';st.textContent='Saqlandi: '+OUT.name;}
   catch(e){var c=e&&e.code;st.className='status';st.textContent=c==='declined'?'Yuklab olish bekor qilindi. Yana bosishingiz mumkin.':c==='rate_limited'?'Bir oz kutib, qayta bosing.':'Yuklab bo\'lmadi. Qayta urinib ko\'ring.';}};
@@ -5959,7 +5959,7 @@ function batchPaint(){var ol=$('bqList');ol.textContent='';var ic={wait:'⏳',ru
   var sum=$('bqSum');if(sum)sum.textContent=n?'· '+n+' ta':'';}
 function safeName(n){return String(n||'video').replace(/[\\/:*?"<>|]+/g,' ').replace(/\s+/g,' ').trim().slice(0,80)||'video';}
 async function batchSaveOut(it){var name=safeName(it.name)+'.'+(OUT.name.split('.').pop()||'mp4');
-  if(window.VideoraDesk){var data=await OUT.blob.arrayBuffer();if(BATCH.dir)return await window.VideoraDesk.writeFile(BATCH.dir,name,data);var pth=await window.VideoraDesk.saveAs(name,'mp4','MP4 video',data);if(!pth)throw new Error('saqlash bekor qilindi');return pth;}
+  if(window.VideoraDesk){var data=(window.__VBUF||await OUT.blob.arrayBuffer());if(BATCH.dir)return await window.VideoraDesk.writeFile(BATCH.dir,name,data);var pth=await window.VideoraDesk.saveAs(name,'mp4','MP4 video',data);if(!pth)throw new Error('saqlash bekor qilindi');return pth;}
   var u=URL.createObjectURL(OUT.blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},120000);return name;}
 async function batchRun(){if(BATCH.running||playing)return;licExpireCheck();if(!LIC.ok){gateShow();return;}if(!canExport()){setStatus('Ketma-ket yaratish uchun dastur kompyuter versiyasida (yoki Google Chrome\'da) ochilishi kerak.');return;}
   if(projAvail()&&!BATCH.dir){var d=await window.VideoraDesk.pickFolder();if(!d){setStatus('Videolar saqlanadigan papkani tanlang.');return;}BATCH.dir=d;}
@@ -12007,7 +12007,7 @@ async function sxExport(){var p=SX.p,e=p.exp;if(SX.xrun)return;var ch=sxExpCheck
     var cv=document.createElement('canvas');cv.width=W;cv.height=H;var cx=cv.getContext('2d',{alpha:false}),NF=Math.max(1,Math.round(L*fps)),kf=Math.max(1,Math.round(fps*2));run.vt0=Date.now();
     for(var f=0;f<NF;f++){if(run.cancel)throw 'cancel';var t=f/fps;sxFrame(cx,W,H,t,{len:L,subs:!!e.subs,fade:!!e.fade,exp:1});var vf=new VideoFrame(cv,{timestamp:Math.round(f*1e6/fps),duration:Math.round(1e6/fps)});venc.encode(vf,{keyFrame:f%kf===0});vf.close();
       if(err)throw err;while(venc.encodeQueueSize>6){await new Promise(function(r){setTimeout(r,4)});if(err)throw err;}if(f%6===0){run.vf=f/NF;run.f=0.1+0.86*f/NF;run.stage='Kadrlar yozilmoqda: '+f+' / '+NF;await nextTick();}}
-    sxXstage('Yakunlanmoqda…',0.97);await venc.flush();if(err)throw err;muxer.finalize();var blob=new Blob([muxer.target.buffer],{type:'video/mp4'});muxer=null;
+    sxXstage('Yakunlanmoqda…',0.97);await venc.flush();if(err)throw err;muxer.finalize();window.__VBUF=muxer.target.buffer;var blob=new Blob([window.__VBUF],{type:'video/mp4'});muxer=null;
     var R=SX.xres={pid:p.id,blob:blob,url:URL.createObjectURL(blob),name:sxExpName(p)+'.mp4',size:blob.size,dur:L,dims:W+'×'+H,fps:fps,codec:({avc:'H.264',hevc:'H.265',vp9:'VP9'}[v.mux]||v.cfg.codec)+' / '+(a.mux==='aac'?'AAC':'Opus')+' '+SR/1000+' kHz'};
     p.lastExport={name:R.name,size:R.size,at:Date.now(),dur:L,dims:R.dims,fps:fps,codec:R.codec,ar:ar,subs:!!e.subs,bgm:!!e.bgm};sxSaveNow();sxXstage('Tayyor',1);fqToast('Video tayyor: '+R.name+' ('+sxHuman(R.size)+')','ok');}
   catch(x){if(x==='cancel'){SX.xerr=null;fqToast('Eksport bekor qilindi');}else{SX.xerr=sxXerrText(x);}try{if(venc&&venc.state!=='closed')venc.close();}catch(y){}try{if(aenc&&aenc.state!=='closed')aenc.close();}catch(y){}}
@@ -15081,7 +15081,7 @@ async function gcExport(){var p=GC.p;if(!p||GC.expRun)return;gcSaveNow();var lis
       while(venc.encodeQueueSize>4)await nextTick();
       if(f%15===0){var si=gcSegAt(TL,f/fps),sg=TL.segs[si];upd(0.08+0.9*f/n,sg.type==='q'?'Video yasalmoqda: '+(sg.i+1)+' / '+TL.n+' savol':sg.type==='intro'?'Video yasalmoqda: kirish':'Video yasalmoqda: yakun');await nextTick();}}
     upd(0.99,'MP4 fayl yakunlanmoqda…');await venc.flush();if(err)throw err;muxer.finalize();
-    var blob=new Blob([muxer.target.buffer],{type:'video/mp4'});muxer=null;
+    window.__VBUF=muxer.target.buffer;var blob=new Blob([window.__VBUF],{type:'video/mp4'});muxer=null;
     GC.exp={blob:blob,url:URL.createObjectURL(blob),name:gcExpName(p)+'.mp4',size:blob.size,dur:TL.total,pid:p.id};p.lastExport=Date.now();gcSaveNow();
     if(typeof vrCount==='function')vrCount('gc',gcTitle(p),TL.total);GC.expRun=null;gcRender();gcToast('Video tayyor ✓','ok');}
   catch(e){GC.expRun=null;if(e==='cancel'){gcToast('Eksport bekor qilindi','');}else{GC.expErr=String(e&&e.message||e);gcToast('Video yasalmadi: '+GC.expErr,'bad');}gcRender();}}
