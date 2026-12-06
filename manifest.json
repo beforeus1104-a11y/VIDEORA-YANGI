@@ -1,13 +1,13 @@
 {
- "version": "8.4.4",
+ "version": "8.4.5",
  "date": "2026-12-06",
  "notes": [
-  "8.4.4: Uzun videolarda «Array buffer allocation failed» xatosi tuzatildi — video kichik bo'laklarda yig'iladi, xotira kam ketadi"
+  "8.4.5: «Rasmga qarab top» — har savolda Pinterest tugmasi (Ctrl+V bilan rasm qo'yish); to'g'ri javoblar A/B/C ga teng bo'linadi"
  ],
- "file": "videora-8.4.4.bin",
- "sig": "yUs7n0HEUQM2kmpgMDWEDXyrcLvaX1VJkMWidlsaP15sLHJ3lcEL6KXIaTiA2DOsgT2d57bLSuvB4O5sTJYmjg==",
- "size": 12029635,
- "sha256": "1835e552c7d9899a6a723c8dd6317259eadd4da920c3c10c7b7c5944bcda580e",
+ "file": "videora-8.4.5.bin",
+ "sig": "IAgtAzzg0bfQokA14ebSKPnSSuJ95Pte+/Yj0S6gkBcsI9BC73TNISKoLfI5UzuNcV/A9w7GSQqjLYCQ3m9CsA==",
+ "size": 12034416,
+ "sha256": "5a1c93d25ab2b2968e98188ab004c1a506038f383349f7c947cc501db0017e5d",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
