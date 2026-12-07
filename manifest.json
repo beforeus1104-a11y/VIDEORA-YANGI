@@ -1,13 +1,13 @@
 {
- "version": "8.4.6",
+ "version": "8.4.7",
  "date": "2026-12-07",
  "notes": [
-  "8.4.6: Logoni top — Pinterest; Rasmga qarab top — barcha turlarda ovozni birdaniga yaratish; Ovozdan top — personajlarga Pinterest"
+  "8.4.7: Ovozdan top — personaj ismlarini yozib berish (mavzu bo'yicha), rasm/ovoz/lavha qidiruvi"
  ],
- "file": "videora-8.4.6.bin",
- "sig": "pLUVtXhRd6+OG5GGTKTQdNYew6W49MOcsC1pW8b5HISlhSVaqhuVAYZY3BvrDxz0cx0kHf57VimSeMqlpqPqMg==",
- "size": 12037668,
- "sha256": "ccb799ef488953c04d288013ca2356db197c8b70a96b301b0ab039b10a3fe636",
+ "file": "videora-8.4.7.bin",
+ "sig": "tdpsfV34ZypL9HmmADxWBgSZKPGSBiFn28uZ7D4Ul/lVtTjjm6vUlTdVLmzk4cKblE0H0choM8HD0iKX9EjdlA==",
+ "size": 12043175,
+ "sha256": "d4095ab097d643f3c66c9ab9c90484a0b3058d9d08a6f4f9f7b582c2b5c390b8",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
