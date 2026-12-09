@@ -1,14 +1,15 @@
 {
- "version": "8.6.3",
+ "version": "8.7.0",
  "date": "2026-12-09",
  "notes": [
-  "Quiz personajlari: video to'liq hajmda qoladi, personaj pastki burchakda turadi",
-  "Farqlisini toping: savol paytida personaj katakni yopmaydi; video yasash tezlashdi"
+  "Matematika va Farqlisini toping: sahifa 6 bosqichga bo'lindi, yangi Dizayn studiyasi (katta namunalar)",
+  "Musiqa kutubxonasi (qidiruv, toifa, sevimli, o'z MP3 lar) va ovoz effektlari kutubxonasi",
+  "Tashqi diktor ovozi: nomi mos kelmasa ham qabul qilinadi, sudrab tashlash, uzun faylni bo'lish"
  ],
- "file": "videora-8.6.3.bin",
- "sig": "ijC7XeWDG9qRig1lXuH+FMjD1YjQ6UCEqhATtxo19a7bJTNrRfqCA25MZCO6wypwXNz5IPgNDYs5NYg4IvBAiQ==",
- "size": 14075106,
- "sha256": "a0833a8c0ade61d522d1db90809b8c6dbe376297a76ef45e7915f18cb6a67031",
+ "file": "videora-8.7.0.bin",
+ "sig": "/F7aKnNA3qnTeqP8VxY79aNIZ9PVI5z/VLNDspLRdKI21LrtCtVrmzVtBWasD3mj/WNrlWKrcxsxjcOeheMfVQ==",
+ "size": 14111140,
+ "sha256": "405e1f37c2dd326ef256fc5981c1bbe3fa3e3efbf8045ba8437f455caf69a9bf",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
