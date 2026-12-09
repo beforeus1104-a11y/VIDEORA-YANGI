@@ -1,15 +1,13 @@
 {
- "version": "8.8.0",
+ "version": "8.9.0",
  "date": "2026-12-09",
  "notes": [
-  "Matematika: 10 ta yangi mustaqil video shabloni (Kids, Neon, Oltin, Doska, Kosmos, Okean, Piksel, Komiks, Minimal, Teleshou)",
-  "Dizayn studiyasi: «Tayyor shablonlar», shrift/rang/fon uchun alohida namunalar",
-  "Diktor kirish, bosqich, yakun va obuna gaplarini ham o'qiydi"
+  "8.9.0: 60 ta quiz shabloni, 40 taymer, 80 o'tish effekti, Audio Engine V2 (mikser, normalizatsiya, 8 voqea effekti, subtitrlar), Premium Audio Library (120 audio), 20 ta canvas shablon"
  ],
- "file": "videora-8.8.0.bin",
- "sig": "gXAhJiz8KwkuVbrU9UizmUis45aJG4DYeBpcKxdVcHPtxie7Ep3Q7NbY/15K6ELHu6TxapqCQzrExdjq9L/ENg==",
- "size": 14185514,
- "sha256": "b85515e07c67b810b94876f4f849e6fac18c73f3c1f9d5adf3d563fb106a9b1f",
+ "file": "videora-8.9.0.bin",
+ "sig": "4OpRWbfj/eH0yLS7ag/HkPu/EeL+4fT/1YvcXIdfa7mJc+1HMPfIC2xmnsJz9Wn3rmeEUpb4xWWOBdEDNeEJow==",
+ "size": 22438050,
+ "sha256": "116e13d50cbaf5fc773def60e031a2699137c198435c5fe689c0d68841f5d14d",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
