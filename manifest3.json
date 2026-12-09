@@ -1,15 +1,14 @@
 {
- "version": "8.6.2",
+ "version": "8.6.3",
  "date": "2026-12-09",
  "notes": [
-  "Quiz: Detective personajlari endi Matematika, Farqlisini toping, Rasmga qarab top, Ovozdan top, Tugmani tanla va This or That'da",
-  "Matematika va Farqlisini toping: dizayn namunalari (shrift, rang, fon), ko'rishda ovoz, tashqi ovoz yuklash",
-  "Comparison: mavzusiz ham ChatGPT/Gemini ochiladi, orqaga tugmasi, bosh sahifada Stickman va Monster orasida"
+  "Quiz personajlari: video to'liq hajmda qoladi, personaj pastki burchakda turadi",
+  "Farqlisini toping: savol paytida personaj katakni yopmaydi; video yasash tezlashdi"
  ],
- "file": "videora-8.6.2.bin",
- "sig": "wF+i6vRIKI+/EC9K+BGze6INVL1L51j0qhaYXUOukuVe+LsVNUFIMJSy38rvBK8adKAIqiWfUERm6oZOj8vGmw==",
- "size": 14076288,
- "sha256": "a71d72d5f125ce057865f04adbcddc69e041836e852dbbf62f4e3964eca07d1a",
+ "file": "videora-8.6.3.bin",
+ "sig": "ijC7XeWDG9qRig1lXuH+FMjD1YjQ6UCEqhATtxo19a7bJTNrRfqCA25MZCO6wypwXNz5IPgNDYs5NYg4IvBAiQ==",
+ "size": 14075106,
+ "sha256": "a0833a8c0ade61d522d1db90809b8c6dbe376297a76ef45e7915f18cb6a67031",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
