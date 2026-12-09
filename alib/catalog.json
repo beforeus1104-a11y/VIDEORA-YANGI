@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "MUSIC_001_Quiz_01",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_001_Quiz_01.mp3",
+    "duration": 17.143,
+    "bpm": 112,
+    "sha256": "2b80dbbe857da49dd005750f7ecab2c0be2a5bdc208087b49d57d8a1a7064f8a"
+  },
+  {
+    "id": "MUSIC_002_Quiz_02",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_002_Quiz_02.mp3",
+    "duration": 16.842,
+    "bpm": 114,
+    "sha256": "184315121b330b5f3f447832e78ce575ced338a5f6d1734f3ef1349bb5b7f32f"
+  },
+  {
+    "id": "MUSIC_003_Quiz_03",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_003_Quiz_03.mp3",
+    "duration": 16.552,
+    "bpm": 116,
+    "sha256": "ef2692868184db2f2c43a2460f2f5af1c134238b643e327e4e3f7eae44324d84"
+  },
+  {
+    "id": "MUSIC_004_Quiz_04",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_004_Quiz_04.mp3",
+    "duration": 16.271,
+    "bpm": 118,
+    "sha256": "35d51a9e924b5bfd5ebe334004c6afb4624827424ce09ec8c362047e0a06f901"
+  },
+  {
+    "id": "MUSIC_005_Quiz_05",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_005_Quiz_05.mp3",
+    "duration": 16.0,
+    "bpm": 120,
+    "sha256": "abefeaf2bcbaa95ec8c1c885d08ee69751c3d3b9ec58fd656a9078cedf5cf2c8"
+  },
+  {
+    "id": "MUSIC_006_Quiz_06",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_006_Quiz_06.mp3",
+    "duration": 15.738,
+    "bpm": 122,
+    "sha256": "7b1ddacc7fba0e39fdda8eb83c000cea5c4acfe9fe85cd1fab515f632a3db76b"
+  },
+  {
+    "id": "MUSIC_007_Quiz_07",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_007_Quiz_07.mp3",
+    "duration": 15.484,
+    "bpm": 124,
+    "sha256": "aeff42518b0bafe9014b80ab0387b0dace0f5bffea7ed3878121370df1eaa3d8"
+  },
+  {
+    "id": "MUSIC_008_Quiz_08",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_008_Quiz_08.mp3",
+    "duration": 15.238,
+    "bpm": 126,
+    "sha256": "5a55f40c38f5b746692ed6f6b2e9cb988d3859d0e258a6e031542d62f3b33417"
+  },
+  {
+    "id": "MUSIC_009_Quiz_09",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_009_Quiz_09.mp3",
+    "duration": 15.0,
+    "bpm": 128,
+    "sha256": "42a59648fceee283e83d3a8a86e7caa5f5757c8fd569640417726027f6e8958a"
+  },
+  {
+    "id": "MUSIC_010_Quiz_10",
+    "type": "MUSIC",
+    "category": "Quiz",
+    "path": "MUSIC/Quiz/MUSIC_010_Quiz_10.mp3",
+    "duration": 14.769,
+    "bpm": 130,
+    "sha256": "79a0ed3073667030f03b3f030812ec0e0fecb6a33e52bc132df92480534f69ef"
+  },
+  {
+    "id": "MUSIC_011_Mystery_01",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_011_Mystery_01.mp3",
+    "duration": 24.615,
+    "bpm": 78,
+    "sha256": "640cde37e6f5d37ee9f2744358f4f286b4296a9ddcd8e697b5a6d9fbb2b2639f"
+  },
+  {
+    "id": "MUSIC_012_Mystery_02",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_012_Mystery_02.mp3",
+    "duration": 24.0,
+    "bpm": 80,
+    "sha256": "0885ab4e21cf33151e158524c9431583c76cce7a7b3ad8034dfe789cf647d487"
+  },
+  {
+    "id": "MUSIC_013_Mystery_03",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_013_Mystery_03.mp3",
+    "duration": 23.415,
+    "bpm": 82,
+    "sha256": "878c3c825d791a27eff285b7ee3156f5a7cd2eee4865aba6e60d7d9473573936"
+  },
+  {
+    "id": "MUSIC_014_Mystery_04",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_014_Mystery_04.mp3",
+    "duration": 22.857,
+    "bpm": 84,
+    "sha256": "d011eb1aa8c8d491b37bb5350d8171567103a8d1702edb6bbe692c347f354223"
+  },
+  {
+    "id": "MUSIC_015_Mystery_05",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_015_Mystery_05.mp3",
+    "duration": 22.326,
+    "bpm": 86,
+    "sha256": "97e94e5d934b6db939a3451afd5f7e60207b1e9b4a7c2280411d74691ae88212"
+  },
+  {
+    "id": "MUSIC_016_Mystery_06",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_016_Mystery_06.mp3",
+    "duration": 21.818,
+    "bpm": 88,
+    "sha256": "b5da3b10b0d76af9a951c3f90c4cc8a45b5c94faaab9656f7ba5259707ae5051"
+  },
+  {
+    "id": "MUSIC_017_Mystery_07",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_017_Mystery_07.mp3",
+    "duration": 21.333,
+    "bpm": 90,
+    "sha256": "b6a1867cd96b42135a6068328c06e903c317ad14c9ca796f00dd09e70287a84b"
+  },
+  {
+    "id": "MUSIC_018_Mystery_08",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_018_Mystery_08.mp3",
+    "duration": 20.87,
+    "bpm": 92,
+    "sha256": "12f009021682dea394e4a3bfb843515c6813ce367afa67c11c1503e8fbeed82f"
+  },
+  {
+    "id": "MUSIC_019_Mystery_09",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_019_Mystery_09.mp3",
+    "duration": 20.426,
+    "bpm": 94,
+    "sha256": "c632ba383209670731e102e7ec1aacb9cf1b7c592939ac18e4b3f9ed0641da32"
+  },
+  {
+    "id": "MUSIC_020_Mystery_10",
+    "type": "MUSIC",
+    "category": "Mystery",
+    "path": "MUSIC/Mystery/MUSIC_020_Mystery_10.mp3",
+    "duration": 20.0,
+    "bpm": 96,
+    "sha256": "71debd52c5972bd20c45b699ea31bb9f96d0bb430b15090b1c055554d147fcab"
+  },
+  {
+    "id": "MUSIC_021_Cartoon_01",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_021_Cartoon_01.mp3",
+    "duration": 14.545,
+    "bpm": 132,
+    "sha256": "eb7be7e0d318c64d54a67c23efa23e35b4c202656cfac79af726ab4b76551c5a"
+  },
+  {
+    "id": "MUSIC_022_Cartoon_02",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_022_Cartoon_02.mp3",
+    "duration": 14.328,
+    "bpm": 134,
+    "sha256": "130a7f70c5bfef872f67534ccf174d54caeb057046fdceed6fec9179abb06fbc"
+  },
+  {
+    "id": "MUSIC_023_Cartoon_03",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_023_Cartoon_03.mp3",
+    "duration": 14.118,
+    "bpm": 136,
+    "sha256": "08e1140d796d31f225aca183071b761a5c3e60b0b364882ffdcdf69264d01846"
+  },
+  {
+    "id": "MUSIC_024_Cartoon_04",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_024_Cartoon_04.mp3",
+    "duration": 13.913,
+    "bpm": 138,
+    "sha256": "63751190d7485da7e1f39cec6eff29d7a696b59b45571bbf88ea721f86942c2a"
+  },
+  {
+    "id": "MUSIC_025_Cartoon_05",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_025_Cartoon_05.mp3",
+    "duration": 13.714,
+    "bpm": 140,
+    "sha256": "c8734f6eccf8757f918ed7b9c7b6155f8c30a3e9e222578e517b5f7c1115c93d"
+  },
+  {
+    "id": "MUSIC_026_Cartoon_06",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_026_Cartoon_06.mp3",
+    "duration": 13.521,
+    "bpm": 142,
+    "sha256": "8b440d996477ad7c6336b29e72233de6231287a0b203e504814e1f639d4c6c3a"
+  },
+  {
+    "id": "MUSIC_027_Cartoon_07",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_027_Cartoon_07.mp3",
+    "duration": 13.333,
+    "bpm": 144,
+    "sha256": "013cf1a9a533eab0ff03df7ccc072e7757f2621466d889ff6485c21cfc602029"
+  },
+  {
+    "id": "MUSIC_028_Cartoon_08",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_028_Cartoon_08.mp3",
+    "duration": 13.151,
+    "bpm": 146,
+    "sha256": "9d3ad7c9284ce537a6714cd18712cd3d2daa3ee980836d4f0063e889ad03a8a9"
+  },
+  {
+    "id": "MUSIC_029_Cartoon_09",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_029_Cartoon_09.mp3",
+    "duration": 12.973,
+    "bpm": 148,
+    "sha256": "6d5a8e972761d58af17609578c0b86c4588ed6dc56981a7fb0200d1bafafa471"
+  },
+  {
+    "id": "MUSIC_030_Cartoon_10",
+    "type": "MUSIC",
+    "category": "Cartoon",
+    "path": "MUSIC/Cartoon/MUSIC_030_Cartoon_10.mp3",
+    "duration": 12.8,
+    "bpm": 150,
+    "sha256": "f3fdd3f61aeddd59419394f44f90b927b0983cfeebca19f7a8836c4fef8d07d2"
+  },
+  {
+    "id": "MUSIC_031_Cinematic_01",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_031_Cinematic_01.mp3",
+    "duration": 21.818,
+    "bpm": 88,
+    "sha256": "c42b03c183529a7c9b96751afef266a909afe39cee9133062d6f97d2dd46552a"
+  },
+  {
+    "id": "MUSIC_032_Cinematic_02",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_032_Cinematic_02.mp3",
+    "duration": 21.333,
+    "bpm": 90,
+    "sha256": "438682efbc4a8071ee3d678c1dc131f6f5d50116caa6be17a8884a53944a1e8d"
+  },
+  {
+    "id": "MUSIC_033_Cinematic_03",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_033_Cinematic_03.mp3",
+    "duration": 20.87,
+    "bpm": 92,
+    "sha256": "028efee25a9c5d436ac61337b39a8f55d5697577bb258979094e1fa2c37e7348"
+  },
+  {
+    "id": "MUSIC_034_Cinematic_04",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_034_Cinematic_04.mp3",
+    "duration": 20.426,
+    "bpm": 94,
+    "sha256": "721f3f7bb27657068de8f147628a34d4b0c596b66b392241ebb5a636e6792210"
+  },
+  {
+    "id": "MUSIC_035_Cinematic_05",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_035_Cinematic_05.mp3",
+    "duration": 20.0,
+    "bpm": 96,
+    "sha256": "6f7a19aa6a3ce9db89c6c4d840f689b6a660b1b1a64b219aa1d2c865db0e6e18"
+  },
+  {
+    "id": "MUSIC_036_Cinematic_06",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_036_Cinematic_06.mp3",
+    "duration": 19.592,
+    "bpm": 98,
+    "sha256": "de7d27dd86f5877c7c15e70b97ba0869a527ad482ea7345a741659c3027e3663"
+  },
+  {
+    "id": "MUSIC_037_Cinematic_07",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_037_Cinematic_07.mp3",
+    "duration": 19.2,
+    "bpm": 100,
+    "sha256": "1d9395b2f49eaeb8427edf64f4f6d7f4a2b7b2ec1c3827dc573fb7788c395d01"
+  },
+  {
+    "id": "MUSIC_038_Cinematic_08",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_038_Cinematic_08.mp3",
+    "duration": 18.824,
+    "bpm": 102,
+    "sha256": "083159e50098eb9a8fc0b8e177aacdc97108c78b8214a72f2998a721f5a91085"
+  },
+  {
+    "id": "MUSIC_039_Cinematic_09",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_039_Cinematic_09.mp3",
+    "duration": 18.462,
+    "bpm": 104,
+    "sha256": "f8077826b484e00ffae8bb9fee0954aea7a8416acfb9cf28f03e0d5bc907a6d1"
+  },
+  {
+    "id": "MUSIC_040_Cinematic_10",
+    "type": "MUSIC",
+    "category": "Cinematic",
+    "path": "MUSIC/Cinematic/MUSIC_040_Cinematic_10.mp3",
+    "duration": 18.113,
+    "bpm": 106,
+    "sha256": "1f2f89c8a22bb161082e7eea6f725155484c7ab09a197c1f30c4836fd2af705b"
+  },
+  {
+    "id": "MUSIC_041_Business_01",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_041_Business_01.mp3",
+    "duration": 18.824,
+    "bpm": 102,
+    "sha256": "1222b3c978aea66e37c00db6a5abd4efdb7b545a447b5a6aa15c76af2bbb5306"
+  },
+  {
+    "id": "MUSIC_042_Business_02",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_042_Business_02.mp3",
+    "duration": 18.462,
+    "bpm": 104,
+    "sha256": "7fd6150f6e4509cc7ec939c481a800b8033a8ecdb65d31726735e15c2a979c46"
+  },
+  {
+    "id": "MUSIC_043_Business_03",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_043_Business_03.mp3",
+    "duration": 18.113,
+    "bpm": 106,
+    "sha256": "d334eb770d0c677b23c6030b697331800608f866c6d2f40e10699f9190966cee"
+  },
+  {
+    "id": "MUSIC_044_Business_04",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_044_Business_04.mp3",
+    "duration": 17.778,
+    "bpm": 108,
+    "sha256": "ff11be7de3920352e9c73537b120909f88a38932cfc0502bec05302eb928619a"
+  },
+  {
+    "id": "MUSIC_045_Business_05",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_045_Business_05.mp3",
+    "duration": 17.455,
+    "bpm": 110,
+    "sha256": "057afd0e09fde20e609125c41c2c24653bf70954d280608864626a4e4f388eb6"
+  },
+  {
+    "id": "MUSIC_046_Business_06",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_046_Business_06.mp3",
+    "duration": 17.143,
+    "bpm": 112,
+    "sha256": "b9f0d30958dcb7633a378adb38cb3e2985625b32d5dc813d15fe3bb57ca1597f"
+  },
+  {
+    "id": "MUSIC_047_Business_07",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_047_Business_07.mp3",
+    "duration": 16.842,
+    "bpm": 114,
+    "sha256": "7bdc7cd1f65797c25b66a4ad3df5f8c3b0d95bc0cec3a7b6171609249cba5bb1"
+  },
+  {
+    "id": "MUSIC_048_Business_08",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_048_Business_08.mp3",
+    "duration": 16.552,
+    "bpm": 116,
+    "sha256": "399c32776aed5d7315d0cf4739e947767a70d25f0ac899a10adf23aad15493ca"
+  },
+  {
+    "id": "MUSIC_049_Business_09",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_049_Business_09.mp3",
+    "duration": 16.271,
+    "bpm": 118,
+    "sha256": "d066435714159a7cb2d5b55d03a5155dba5918ab80bb0418cd9ea58489322fa2"
+  },
+  {
+    "id": "MUSIC_050_Business_10",
+    "type": "MUSIC",
+    "category": "Business",
+    "path": "MUSIC/Business/MUSIC_050_Business_10.mp3",
+    "duration": 16.0,
+    "bpm": 120,
+    "sha256": "aa69d2274437b043f3445b69da8223df6cea617ee9754a7ee25c52f75db86531"
+  },
+  {
+    "id": "MUSIC_051_Electronic_01",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_051_Electronic_01.mp3",
+    "duration": 13.714,
+    "bpm": 140,
+    "sha256": "4b464ac8daced5087be20d68dedfc2fb47baaae724b03b7e4fa9ef79ff226c61"
+  },
+  {
+    "id": "MUSIC_052_Electronic_02",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_052_Electronic_02.mp3",
+    "duration": 13.521,
+    "bpm": 142,
+    "sha256": "66d2cde6a76c7a5a9edbc16952e2131ae3b6f67745b695a628b108f566c5e794"
+  },
+  {
+    "id": "MUSIC_053_Electronic_03",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_053_Electronic_03.mp3",
+    "duration": 13.333,
+    "bpm": 144,
+    "sha256": "55a21e1e9f5ff426669c60af89c7005405c99592f5668a66c5e56b8fa8a86178"
+  },
+  {
+    "id": "MUSIC_054_Electronic_04",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_054_Electronic_04.mp3",
+    "duration": 13.151,
+    "bpm": 146,
+    "sha256": "1a945763e025df62aad0412149cb3aa1400a8b82e3e83056158a4d7857d55be3"
+  },
+  {
+    "id": "MUSIC_055_Electronic_05",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_055_Electronic_05.mp3",
+    "duration": 12.973,
+    "bpm": 148,
+    "sha256": "171acefb34d9c83e6e0ea143924d88394c48ebebf8773a205e2cc30b3257d393"
+  },
+  {
+    "id": "MUSIC_056_Electronic_06",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_056_Electronic_06.mp3",
+    "duration": 12.8,
+    "bpm": 150,
+    "sha256": "7de6973a40a22eae642d8b61badbf82e87283e2d8f1f68003e0562b59a9f5d2f"
+  },
+  {
+    "id": "MUSIC_057_Electronic_07",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_057_Electronic_07.mp3",
+    "duration": 12.632,
+    "bpm": 152,
+    "sha256": "64af2450c968043faa4c9217a3fd1fa0fb5c3e0a9d5403873a96163aa826ccde"
+  },
+  {
+    "id": "MUSIC_058_Electronic_08",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_058_Electronic_08.mp3",
+    "duration": 12.468,
+    "bpm": 154,
+    "sha256": "d49ac3ce76a21a674aab89cd6f657625ecfba7c8daf9a8cc8b0fcfef73f6759c"
+  },
+  {
+    "id": "MUSIC_059_Electronic_09",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_059_Electronic_09.mp3",
+    "duration": 12.308,
+    "bpm": 156,
+    "sha256": "495d3696d00847503ecfe4d8738f2de9bcc576681feebfe739081b84cb5931f8"
+  },
+  {
+    "id": "MUSIC_060_Electronic_10",
+    "type": "MUSIC",
+    "category": "Electronic",
+    "path": "MUSIC/Electronic/MUSIC_060_Electronic_10.mp3",
+    "duration": 12.152,
+    "bpm": 158,
+    "sha256": "e6bc94f3cddf5af7b96fc4efcf0e741c460f29b6817f01b276926ecfaad41831"
+  },
+  {
+    "id": "SFX_001_Correct_01",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_001_Correct_01.mp3",
+    "duration": 0.8,
+    "bpm": null,
+    "sha256": "9aab7d9353ded8dc96920eb0e62a1b23f994579120e62d992f0acc3479efcbeb"
+  },
+  {
+    "id": "SFX_002_Correct_02",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_002_Correct_02.mp3",
+    "duration": 0.845,
+    "bpm": null,
+    "sha256": "f36c9415be144c4b083fad8a0c1c35cc925b370f506cc17f364b766883cd6178"
+  },
+  {
+    "id": "SFX_003_Correct_03",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_003_Correct_03.mp3",
+    "duration": 0.89,
+    "bpm": null,
+    "sha256": "5a3b45b83bf6ab8e89c053b3b3e809556c2c3a813232db06d964a6f2c3d591a3"
+  },
+  {
+    "id": "SFX_004_Correct_04",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_004_Correct_04.mp3",
+    "duration": 0.935,
+    "bpm": null,
+    "sha256": "dc1702e2f7a80304b28c03e0773474cb8ccece3126023e57f82b49262ac6b71d"
+  },
+  {
+    "id": "SFX_005_Correct_05",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_005_Correct_05.mp3",
+    "duration": 0.98,
+    "bpm": null,
+    "sha256": "06f28a6713cf794ed18b2ca73ad8955921abaaad298028879aea8a8886610a52"
+  },
+  {
+    "id": "SFX_006_Correct_06",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_006_Correct_06.mp3",
+    "duration": 1.025,
+    "bpm": null,
+    "sha256": "79d4f0ce7daaa8168a170310ccaa9b5e3a451db461f0c661e133ca7ed7368538"
+  },
+  {
+    "id": "SFX_007_Correct_07",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_007_Correct_07.mp3",
+    "duration": 1.07,
+    "bpm": null,
+    "sha256": "eaa3ef980bca364f91e5b156860f0f3435c3ebd9d6f77a417d18c1724d082035"
+  },
+  {
+    "id": "SFX_008_Correct_08",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_008_Correct_08.mp3",
+    "duration": 1.115,
+    "bpm": null,
+    "sha256": "5b6d939684978d9022ac05954aa9a9a6c762667635311dc3b3100cbee90be95f"
+  },
+  {
+    "id": "SFX_009_Correct_09",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_009_Correct_09.mp3",
+    "duration": 1.16,
+    "bpm": null,
+    "sha256": "f5df62be0e39b2562715305932213336539ca19f3e978803488509a450bd08fe"
+  },
+  {
+    "id": "SFX_010_Correct_10",
+    "type": "SFX",
+    "category": "Correct",
+    "path": "SFX/Correct/SFX_010_Correct_10.mp3",
+    "duration": 1.205,
+    "bpm": null,
+    "sha256": "38169306c2e7882dc0577a3d572525d2b62599ffa70487f5ce0e8f998a05dd51"
+  },
+  {
+    "id": "SFX_011_Wrong_01",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_011_Wrong_01.mp3",
+    "duration": 0.65,
+    "bpm": null,
+    "sha256": "a4a5d7bb4fb517f9a3ff6ba1b66cffd5c84d7e14dbc522e1ce5240eb121a1644"
+  },
+  {
+    "id": "SFX_012_Wrong_02",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_012_Wrong_02.mp3",
+    "duration": 0.695,
+    "bpm": null,
+    "sha256": "4ae78e70c96cd86054564fe7e45baae0be386ee3b74102e05a8d0664043d18b2"
+  },
+  {
+    "id": "SFX_013_Wrong_03",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_013_Wrong_03.mp3",
+    "duration": 0.74,
+    "bpm": null,
+    "sha256": "059315040bfcdcee66f8070ce3a5f3141852c0b04b3668aea606cf20b7a5fd94"
+  },
+  {
+    "id": "SFX_014_Wrong_04",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_014_Wrong_04.mp3",
+    "duration": 0.785,
+    "bpm": null,
+    "sha256": "c18b2edcca4d8e5669b55aa9339d9168f4384538e0adfa786d1f74087f9b97eb"
+  },
+  {
+    "id": "SFX_015_Wrong_05",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_015_Wrong_05.mp3",
+    "duration": 0.83,
+    "bpm": null,
+    "sha256": "2df7f619cbfb7ddd5870b9ed07568268380779e55cca06c1527c3d59389ebff5"
+  },
+  {
+    "id": "SFX_016_Wrong_06",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_016_Wrong_06.mp3",
+    "duration": 0.875,
+    "bpm": null,
+    "sha256": "d3bb3644c5c45f49d06bc7274edbfffbccbea86796822608539ce82f252c013e"
+  },
+  {
+    "id": "SFX_017_Wrong_07",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_017_Wrong_07.mp3",
+    "duration": 0.92,
+    "bpm": null,
+    "sha256": "5c447acd68fb476e23d3f4fcb2c6ba96c6d9a4299e252fa1603921268e463af1"
+  },
+  {
+    "id": "SFX_018_Wrong_08",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_018_Wrong_08.mp3",
+    "duration": 0.965,
+    "bpm": null,
+    "sha256": "22ef5836226d12efa45570f9decd960039f7d5cd1ff65348b942af3001de394c"
+  },
+  {
+    "id": "SFX_019_Wrong_09",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_019_Wrong_09.mp3",
+    "duration": 1.01,
+    "bpm": null,
+    "sha256": "c07f7ba5217e2340aa34babbfc5f2099af230626c0aa7e659f0f247b8c1b3870"
+  },
+  {
+    "id": "SFX_020_Wrong_10",
+    "type": "SFX",
+    "category": "Wrong",
+    "path": "SFX/Wrong/SFX_020_Wrong_10.mp3",
+    "duration": 1.055,
+    "bpm": null,
+    "sha256": "bb7518407400ed1b5f6abf5ef7f9e208b5d1a7aa1652427c11ebd824f4d77bc8"
+  },
+  {
+    "id": "SFX_021_Timer_01",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_021_Timer_01.mp3",
+    "duration": 1.0,
+    "bpm": null,
+    "sha256": "260dd7dce3941cb372130fc5c194b0d13c7458fe71e423bdb86aebc0f0361106"
+  },
+  {
+    "id": "SFX_022_Timer_02",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_022_Timer_02.mp3",
+    "duration": 1.045,
+    "bpm": null,
+    "sha256": "3f5f871e21f985bed109bd1f261b61057e32a26e956aa75fd4e7bbce1b966e3d"
+  },
+  {
+    "id": "SFX_023_Timer_03",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_023_Timer_03.mp3",
+    "duration": 1.09,
+    "bpm": null,
+    "sha256": "7b4f84ef64b9f1bb8e286152aec1a07bc410e46a61e1005cd12115b29a5e247c"
+  },
+  {
+    "id": "SFX_024_Timer_04",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_024_Timer_04.mp3",
+    "duration": 1.135,
+    "bpm": null,
+    "sha256": "2a4f6001a8e4e810241148a1cde086f97585c11f3e7ffd441a409088a1d41b2c"
+  },
+  {
+    "id": "SFX_025_Timer_05",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_025_Timer_05.mp3",
+    "duration": 1.18,
+    "bpm": null,
+    "sha256": "6925f94b8b590869b37c020fb76e6ad5f2d2b00819c2773a1a7413419c7d581c"
+  },
+  {
+    "id": "SFX_026_Timer_06",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_026_Timer_06.mp3",
+    "duration": 1.225,
+    "bpm": null,
+    "sha256": "a7ad3c9a6becd5189869e448f1e743bf2acb07a5fff4df1e4adc8f0ad35503dc"
+  },
+  {
+    "id": "SFX_027_Timer_07",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_027_Timer_07.mp3",
+    "duration": 1.27,
+    "bpm": null,
+    "sha256": "e2cca2da74be52676890c1a5712fbce9e1adbbc97ded90c8078975f0309f0d9f"
+  },
+  {
+    "id": "SFX_028_Timer_08",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_028_Timer_08.mp3",
+    "duration": 1.315,
+    "bpm": null,
+    "sha256": "a66b144b2b85f22668b453b4be85092e0393ff7ec366082bf2bbd7c464cbbdb0"
+  },
+  {
+    "id": "SFX_029_Timer_09",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_029_Timer_09.mp3",
+    "duration": 1.36,
+    "bpm": null,
+    "sha256": "f7a444c136eff6dc1ce77f87b8809536ee0c1451ac88f12f04aa02d0610dd241"
+  },
+  {
+    "id": "SFX_030_Timer_10",
+    "type": "SFX",
+    "category": "Timer",
+    "path": "SFX/Timer/SFX_030_Timer_10.mp3",
+    "duration": 1.405,
+    "bpm": null,
+    "sha256": "98c6b64729920381b4bba7c2241d5aca7bfc16a581c438ecaeca392ba2899feb"
+  },
+  {
+    "id": "SFX_031_Transition_01",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_031_Transition_01.mp3",
+    "duration": 1.1,
+    "bpm": null,
+    "sha256": "41ab9f9845ee7d8dd3fc0c23a93935fc5e061b2d8b73b0dc4b145fb8fed76cf8"
+  },
+  {
+    "id": "SFX_032_Transition_02",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_032_Transition_02.mp3",
+    "duration": 1.145,
+    "bpm": null,
+    "sha256": "21cb0c6b10511cd531a12357dff6bfb7b96a06559b8018fb4db641806fb70d80"
+  },
+  {
+    "id": "SFX_033_Transition_03",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_033_Transition_03.mp3",
+    "duration": 1.19,
+    "bpm": null,
+    "sha256": "f18ae8b5f5760bf8393e2a4a1882740cfeb6ac2f9871712be1a76bba14996c2e"
+  },
+  {
+    "id": "SFX_034_Transition_04",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_034_Transition_04.mp3",
+    "duration": 1.235,
+    "bpm": null,
+    "sha256": "dd84cf24d8e2cd565ae612fa2a3153d8d501ac6693de36db8b7bdf0936a087a2"
+  },
+  {
+    "id": "SFX_035_Transition_05",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_035_Transition_05.mp3",
+    "duration": 1.28,
+    "bpm": null,
+    "sha256": "05344159e690cd46c85cf0b4635e0d7559dd946a47946159fdece9f217c58bb7"
+  },
+  {
+    "id": "SFX_036_Transition_06",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_036_Transition_06.mp3",
+    "duration": 1.325,
+    "bpm": null,
+    "sha256": "d97e1d95d2081909a4b09ffc6defef1d49d8a202b232b84e5a64632cfd3ff733"
+  },
+  {
+    "id": "SFX_037_Transition_07",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_037_Transition_07.mp3",
+    "duration": 1.37,
+    "bpm": null,
+    "sha256": "3a5d03e5e012ae8f5c0031c7934885ca66297e18973881107d64288030b57b6e"
+  },
+  {
+    "id": "SFX_038_Transition_08",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_038_Transition_08.mp3",
+    "duration": 1.415,
+    "bpm": null,
+    "sha256": "51d9f0adce60ff3e728aa44d82b7744e30de1e29a0c6191c1300888272de54a2"
+  },
+  {
+    "id": "SFX_039_Transition_09",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_039_Transition_09.mp3",
+    "duration": 1.46,
+    "bpm": null,
+    "sha256": "56b41b05c79d3eade662f6fc69351be65fb883e9601b287adc08071d5cde4eb0"
+  },
+  {
+    "id": "SFX_040_Transition_10",
+    "type": "SFX",
+    "category": "Transition",
+    "path": "SFX/Transition/SFX_040_Transition_10.mp3",
+    "duration": 1.505,
+    "bpm": null,
+    "sha256": "c0c2aa397cfa35d9d69b7d9ab88057d9f17c115746ecff2f0da72462c6330d6c"
+  },
+  {
+    "id": "SFX_041_Cartoon_01",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_041_Cartoon_01.mp3",
+    "duration": 0.7,
+    "bpm": null,
+    "sha256": "e87cf867c323de8fdf704043a406377a4f0c4a4e69652e36d95d255e845c9999"
+  },
+  {
+    "id": "SFX_042_Cartoon_02",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_042_Cartoon_02.mp3",
+    "duration": 0.745,
+    "bpm": null,
+    "sha256": "ee44bd9e3d95e3579973c03806563bc155bac617c889ab5ee5271acffd094161"
+  },
+  {
+    "id": "SFX_043_Cartoon_03",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_043_Cartoon_03.mp3",
+    "duration": 0.79,
+    "bpm": null,
+    "sha256": "2c95268da808a2a9744cba0f383a16582d9ee3ce62a97c1388db526b27107575"
+  },
+  {
+    "id": "SFX_044_Cartoon_04",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_044_Cartoon_04.mp3",
+    "duration": 0.835,
+    "bpm": null,
+    "sha256": "94dd63f7d2311cf41a4e5a9c3362bb1e1e259ef3f719d5efb2c67e66053ad449"
+  },
+  {
+    "id": "SFX_045_Cartoon_05",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_045_Cartoon_05.mp3",
+    "duration": 0.88,
+    "bpm": null,
+    "sha256": "d3b3c125701f140d848ca43700fdab970035226ea9c43d698809ab44683bb4cc"
+  },
+  {
+    "id": "SFX_046_Cartoon_06",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_046_Cartoon_06.mp3",
+    "duration": 0.925,
+    "bpm": null,
+    "sha256": "55a55286ec6c5c1fbfdcbd0cd75b26dc593eba9bf14e60533d4b10c344bcb8c9"
+  },
+  {
+    "id": "SFX_047_Cartoon_07",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_047_Cartoon_07.mp3",
+    "duration": 0.97,
+    "bpm": null,
+    "sha256": "0441de7c93f7487601401d6bb0396240d41d9cb6afaa98a9c3711554956eb669"
+  },
+  {
+    "id": "SFX_048_Cartoon_08",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_048_Cartoon_08.mp3",
+    "duration": 1.015,
+    "bpm": null,
+    "sha256": "7b66ba83088d623d945c1260620506a83f16410a9f13a3f7f63208d3720db836"
+  },
+  {
+    "id": "SFX_049_Cartoon_09",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_049_Cartoon_09.mp3",
+    "duration": 1.06,
+    "bpm": null,
+    "sha256": "9f4f4b2b47162adbf904e1df862d01537102e6dcde5a435d903f3175c58e8e6b"
+  },
+  {
+    "id": "SFX_050_Cartoon_10",
+    "type": "SFX",
+    "category": "Cartoon",
+    "path": "SFX/Cartoon/SFX_050_Cartoon_10.mp3",
+    "duration": 1.105,
+    "bpm": null,
+    "sha256": "e3b291f2c36cb3570e1ffae8c93fbc57363d72a9423772857e40bc3b05936eb6"
+  },
+  {
+    "id": "SFX_051_Victory_01",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_051_Victory_01.mp3",
+    "duration": 2.0,
+    "bpm": null,
+    "sha256": "15b28b506d7bbd05dde268ae139e464fe202d439d5c330678ff1af33dc94f800"
+  },
+  {
+    "id": "SFX_052_Victory_02",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_052_Victory_02.mp3",
+    "duration": 2.045,
+    "bpm": null,
+    "sha256": "8809f579e1d12259009bb11531a451478f86c48081d407f7632bc2bcd0f6b75f"
+  },
+  {
+    "id": "SFX_053_Victory_03",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_053_Victory_03.mp3",
+    "duration": 2.09,
+    "bpm": null,
+    "sha256": "a524a00be8a0dcc520e31fcc0bbfe5759529f4839b7c7a59d4be6a48bdd6b240"
+  },
+  {
+    "id": "SFX_054_Victory_04",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_054_Victory_04.mp3",
+    "duration": 2.135,
+    "bpm": null,
+    "sha256": "cc06e1b61083ecc2ef564fddab1c5788435e966b328fb99262b158875b811994"
+  },
+  {
+    "id": "SFX_055_Victory_05",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_055_Victory_05.mp3",
+    "duration": 2.18,
+    "bpm": null,
+    "sha256": "b152ff3073283246d04e5083477f5efc3c7a2a87b0e1a58516372b202b6a0cd6"
+  },
+  {
+    "id": "SFX_056_Victory_06",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_056_Victory_06.mp3",
+    "duration": 2.225,
+    "bpm": null,
+    "sha256": "c172c4dff7202cc6ab3d8a439da6c21a570476ac30a5f84c4895e101421b85b4"
+  },
+  {
+    "id": "SFX_057_Victory_07",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_057_Victory_07.mp3",
+    "duration": 2.27,
+    "bpm": null,
+    "sha256": "c05dc8310480fe71e80dbc341e2a3e2033062e37f6ecff6f33d4cef764684dc2"
+  },
+  {
+    "id": "SFX_058_Victory_08",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_058_Victory_08.mp3",
+    "duration": 2.315,
+    "bpm": null,
+    "sha256": "c4ea97d992d456d0d0ce48fd222ee692754799b74dafa83cf95c2b10a6900c50"
+  },
+  {
+    "id": "SFX_059_Victory_09",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_059_Victory_09.mp3",
+    "duration": 2.36,
+    "bpm": null,
+    "sha256": "fb6711525c55b8e3974992caa7a7a0e3522fabe4ff53f2ad051ef51a841005e7"
+  },
+  {
+    "id": "SFX_060_Victory_10",
+    "type": "SFX",
+    "category": "Victory",
+    "path": "SFX/Victory/SFX_060_Victory_10.mp3",
+    "duration": 2.405,
+    "bpm": null,
+    "sha256": "74bd6425d0d25e4131ab0ed9efe261f50d3ce92f643169104a887d50f6d2b1f3"
+  }
+]
