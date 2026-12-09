@@ -1,13 +1,15 @@
 {
- "version": "8.6.1",
+ "version": "8.6.2",
  "date": "2026-12-09",
  "notes": [
-  "Quiz: yangi «Farqlisini toping!» — ko'z o'tkirligi viktorinasi: 50 savol, 4 bosqich, 10 xil maxsus savol, 3D rasmlar dastur ichida"
+  "Quiz: Detective personajlari endi Matematika, Farqlisini toping, Rasmga qarab top, Ovozdan top, Tugmani tanla va This or That'da",
+  "Matematika va Farqlisini toping: dizayn namunalari (shrift, rang, fon), ko'rishda ovoz, tashqi ovoz yuklash",
+  "Comparison: mavzusiz ham ChatGPT/Gemini ochiladi, orqaga tugmasi, bosh sahifada Stickman va Monster orasida"
  ],
- "file": "videora-8.6.1.bin",
- "sig": "5neexM5BiiWrTdVecPw3OsLFDZG51Gdt4vNsNhc2gm0AKrjlfmIkEKNQfLNCLiYwpB28RAFYzr8Cvgx0qJ5hwg==",
- "size": 14036287,
- "sha256": "67ac885db787466f030b0c9d6b5aa08b866cb32c36200ef773c26985edab6f2d",
+ "file": "videora-8.6.2.bin",
+ "sig": "wF+i6vRIKI+/EC9K+BGze6INVL1L51j0qhaYXUOukuVe+LsVNUFIMJSy38rvBK8adKAIqiWfUERm6oZOj8vGmw==",
+ "size": 14076288,
+ "sha256": "a71d72d5f125ce057865f04adbcddc69e041836e852dbbf62f4e3964eca07d1a",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
