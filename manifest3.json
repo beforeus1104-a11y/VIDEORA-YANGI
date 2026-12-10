@@ -1,13 +1,14 @@
 {
- "version": "8.9.5",
+ "version": "8.9.6",
  "date": "2026-12-10",
  "notes": [
-  "8.9.5: tayyor videoni saqlash telefon va kompyuterda tuzatildi; 3 yangi premium shablon (Soft Clay 3D, Black & Gold, Ocean Fantasy)"
+  "Telefon brauzerida (iPhone/Android) tayyor video endi saqlanadi: Web Share orqali galereya yoki fayllarga",
+  "Android ilovasida saqlash xato bersa — Web Share zaxira yo'li ishlaydi",
+  "Boshqa hamma funksiya o'zgarmagan (8.9.5 bilan bir xil)"
  ],
- "file": "videora-8.9.5.bin",
- "sig": "TsdbZ2J69Op1cOW/ahASUWllrEr3GlzQiIBP06nQ99ZKGv+XN1iHiirmU6S0++RGsLUxxQSGWd9OCYEcNTDgHQ==",
- "size": 25257519,
- "sha256": "b248a4320a1994acc2d489e09bf2b61ad24179332c90eec7b97f8ac5b12a029e",
- "full": false,
- "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
+ "file": "videora-8.9.6.bin",
+ "sig": "Z/zyrY+NDjK7X/f4VNDJ5OA6l+8FOyJdfKhO/T5plqAd1AqkvScYYALDwvtmbGrZT/u4bXeVDpbrvz2sRLkxuA==",
+ "size": 25258315,
+ "sha256": "7cf3826066817201b0ba74f0161c6cc376d3cca7ec551092573273c1137a1b51",
+ "full": false
 }
