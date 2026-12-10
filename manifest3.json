@@ -1,14 +1,15 @@
 {
- "version": "8.9.6",
+ "version": "8.9.7",
  "date": "2026-12-10",
  "notes": [
-  "Telefon brauzerida (iPhone/Android) tayyor video endi saqlanadi: Web Share orqali galereya yoki fayllarga",
-  "Android ilovasida saqlash xato bersa — Web Share zaxira yo'li ishlaydi",
-  "Boshqa hamma funksiya o'zgarmagan (8.9.5 bilan bir xil)"
+  "ChatGPT/Gemini ro'yxatini joylashda uzun nomli qahramonlar (Skibidi, Trevor Henderson va h.k.) endi tushib qolmaydi",
+  "Nom chegarasi 7 so'z/70 belgidan 12 so'z/90 belgiga kengaytirildi",
+  "Telefon brauzerida video saqlash (Web Share) — 8.9.6 bilan bir xil",
+  "Boshqa funksiyalar o'zgarmagan"
  ],
- "file": "videora-8.9.6.bin",
- "sig": "Z/zyrY+NDjK7X/f4VNDJ5OA6l+8FOyJdfKhO/T5plqAd1AqkvScYYALDwvtmbGrZT/u4bXeVDpbrvz2sRLkxuA==",
- "size": 25258315,
- "sha256": "7cf3826066817201b0ba74f0161c6cc376d3cca7ec551092573273c1137a1b51",
+ "file": "videora-8.9.7.bin",
+ "sig": "MMJ4ivPn9xp28SIV85R31viMZaSR4GQd9C+QsQFWejl/c96Ery8qHCXCfqXYBpOJX6bLH+pLncopm98EdGscyw==",
+ "size": 25258316,
+ "sha256": "d4f564266fe3f2e42c9136b9464737a937cec8ef3643edf54f07922f61a3fccb",
  "full": false
 }
