@@ -1,0 +1,1397 @@
+[
+ {
+  "id": "BG_001_Candy_Math",
+  "name": "Candy Math",
+  "file": "BG_001_Candy_Math.jpg",
+  "sha256": "5cd2ee5c67f923cdfbc82b28b27d663abfa08f852a8d5c397f3d5b3ccb62c691",
+  "size_f": 370402,
+  "size_m": 120449,
+  "size_t": 18151
+ },
+ {
+  "id": "BG_002_Space_Galaxy",
+  "name": "Space Galaxy",
+  "file": "BG_002_Space_Galaxy.jpg",
+  "sha256": "75db7516edefbac075526b2ecbde592c648732eb53fbb0a3edd75434a9086c45",
+  "size_f": 318526,
+  "size_m": 93515,
+  "size_t": 13514
+ },
+ {
+  "id": "BG_003_Underwater",
+  "name": "Underwater",
+  "file": "BG_003_Underwater.jpg",
+  "sha256": "8d2a83bb51c93a1c4b52879dc6999c50ee812058f6a78fb02742aef95df70053",
+  "size_f": 392094,
+  "size_m": 122677,
+  "size_t": 17333
+ },
+ {
+  "id": "BG_004_Quiz_Sunburst",
+  "name": "Quiz Sunburst",
+  "file": "BG_004_Quiz_Sunburst.jpg",
+  "sha256": "cb312855a49aaf23e06eecf13a353d280b02c3b329fa2938d8b493075cc0a1f6",
+  "size_f": 170347,
+  "size_m": 54722,
+  "size_t": 8670
+ },
+ {
+  "id": "BG_005_Enchanted_Forest",
+  "name": "Enchanted Forest",
+  "file": "BG_005_Enchanted_Forest.jpg",
+  "sha256": "40c59e7f75e10a46e080ff8a138a0060e7286dafee4c716144ca4a7397c13b06",
+  "size_f": 518993,
+  "size_m": 156822,
+  "size_t": 21436
+ },
+ {
+  "id": "BG_006_Cyber_Arena",
+  "name": "Cyber Arena",
+  "file": "BG_006_Cyber_Arena.jpg",
+  "sha256": "0eedd6bbc3094a84f2c61baee3baf372dbef6299913ae358c1afe29ba08c4c15",
+  "size_f": 289739,
+  "size_m": 90744,
+  "size_t": 13529
+ },
+ {
+  "id": "BG_007_Winter_Wonderland",
+  "name": "Winter Wonderland",
+  "file": "BG_007_Winter_Wonderland.jpg",
+  "sha256": "9a4b2338e8598c6b296c2a0e67de88806cfcd396fd3ddfad548ec8e35bfe490f",
+  "size_f": 456869,
+  "size_m": 137191,
+  "size_t": 18533
+ },
+ {
+  "id": "BG_008_Football_Stadium",
+  "name": "Football Stadium",
+  "file": "BG_008_Football_Stadium.jpg",
+  "sha256": "87711b21c9eb0a2d7f895b510d9e7375c2661fdb03c4e0a2e508d9f3de579761",
+  "size_f": 541115,
+  "size_m": 148052,
+  "size_t": 17378
+ },
+ {
+  "id": "BG_009_Dinosaur_World",
+  "name": "Dinosaur World",
+  "file": "BG_009_Dinosaur_World.jpg",
+  "sha256": "6a1688ecc0f5a3b58a7c7b26ec01ee7e7252a474544ba657ac3d0f941ca5b378",
+  "size_f": 559680,
+  "size_m": 164197,
+  "size_t": 21815
+ },
+ {
+  "id": "BG_010_Ancient_Egypt",
+  "name": "Ancient Egypt",
+  "file": "BG_010_Ancient_Egypt.jpg",
+  "sha256": "efdbaaedfcee7c3efe00f834cfd725587345c813c45738a56503e961ce6f5cd1",
+  "size_f": 501918,
+  "size_m": 153839,
+  "size_t": 20297
+ },
+ {
+  "id": "BG_011_Toy_Town",
+  "name": "Toy Town",
+  "file": "BG_011_Toy_Town.jpg",
+  "sha256": "89943cec36a8bdce328825bc5a11cdc5ad349ef666989003f1f17507ad531736",
+  "size_f": 343435,
+  "size_m": 113705,
+  "size_t": 18635
+ },
+ {
+  "id": "BG_012_Crystal_Cave",
+  "name": "Crystal Cave",
+  "file": "BG_012_Crystal_Cave.jpg",
+  "sha256": "00629589a34ad248a6489b8644420b2a92df60e17168a7043d7f7a12931c13f5",
+  "size_f": 525793,
+  "size_m": 153717,
+  "size_t": 20132
+ },
+ {
+  "id": "BG_013_Sky_City",
+  "name": "Sky City",
+  "file": "BG_013_Sky_City.jpg",
+  "sha256": "0621bd08444df5c534ac6d21e1f2cd87087f251660273c7a789a48a803740783",
+  "size_f": 490924,
+  "size_m": 154146,
+  "size_t": 20895
+ },
+ {
+  "id": "BG_014_Robot_Lab",
+  "name": "Robot Lab",
+  "file": "BG_014_Robot_Lab.jpg",
+  "sha256": "936dc0876204940b841d1af2241b3a157e59dc20bc33034ed6f28b82988f512e",
+  "size_f": 468257,
+  "size_m": 150536,
+  "size_t": 21270
+ },
+ {
+  "id": "BG_015_Treasure_Island",
+  "name": "Treasure Island",
+  "file": "BG_015_Treasure_Island.jpg",
+  "sha256": "29c5a1ec22fdeecfa5d22ba54fc0a60058218f2b943525d1c3043096db97dd19",
+  "size_f": 511469,
+  "size_m": 156148,
+  "size_t": 21393
+ },
+ {
+  "id": "BG_016_Sakura_Garden",
+  "name": "Sakura Garden",
+  "file": "BG_016_Sakura_Garden.jpg",
+  "sha256": "81027f21c165ea9db99d7afac23f390aac4c6083f2eeab670d11c918f3659a5d",
+  "size_f": 591288,
+  "size_m": 181569,
+  "size_t": 23214
+ },
+ {
+  "id": "BG_017_Ice_Kingdom",
+  "name": "Ice Kingdom",
+  "file": "BG_017_Ice_Kingdom.jpg",
+  "sha256": "53e6c332da506f545bc9bdffa1e522ac5b5d606505f82685b04bf92030b5f380",
+  "size_f": 536285,
+  "size_m": 161044,
+  "size_t": 21277
+ },
+ {
+  "id": "BG_018_Football_Arena",
+  "name": "Football Arena",
+  "file": "BG_018_Football_Arena.jpg",
+  "sha256": "2c42e4299f53ac1624b49bc8cb52bb6afe5e7f1326320c944a2f791f56559989",
+  "size_f": 549123,
+  "size_m": 159210,
+  "size_t": 18176
+ },
+ {
+  "id": "BG_019_Magic_Library",
+  "name": "Magic Library",
+  "file": "BG_019_Magic_Library.jpg",
+  "sha256": "2b5d8b3436c02401ce6347e25451427ed47aed1be652ee23bc5f3203f0e9a19c",
+  "size_f": 595053,
+  "size_m": 182430,
+  "size_t": 22805
+ },
+ {
+  "id": "BG_020_Racing_World",
+  "name": "Racing World",
+  "file": "BG_020_Racing_World.jpg",
+  "sha256": "02670e3315c09b00a50750a3b6b48ede2daeae01d4f3a686971a29fc8f026f1a",
+  "size_f": 522691,
+  "size_m": 163950,
+  "size_t": 21588
+ },
+ {
+  "id": "BG_021_Underwater_Palace",
+  "name": "Underwater Palace",
+  "file": "BG_021_Underwater_Palace.jpg",
+  "sha256": "199e66a8295af74923b7047a23827e50d627f3d4c5e28359779e7f71dec0236c",
+  "size_f": 525801,
+  "size_m": 155382,
+  "size_t": 19534
+ },
+ {
+  "id": "BG_022_Neon_City",
+  "name": "Neon City",
+  "file": "BG_022_Neon_City.jpg",
+  "sha256": "239489a9b9fd8cf418d1c9d0c5ab35a2b16b8955837c770f3ad245b413839fae",
+  "size_f": 450312,
+  "size_m": 135213,
+  "size_t": 18453
+ },
+ {
+  "id": "BG_023_Jungle_Temple",
+  "name": "Jungle Temple",
+  "file": "BG_023_Jungle_Temple.jpg",
+  "sha256": "42ea27bdd259c94b6113abc94a1b0974bffdcf8632dc6cf001fae435e9982ecc",
+  "size_f": 638682,
+  "size_m": 182605,
+  "size_t": 21294
+ },
+ {
+  "id": "BG_024_Winter_Dusk",
+  "name": "Winter Dusk",
+  "file": "BG_024_Winter_Dusk.jpg",
+  "sha256": "4d8c08e65f1d415e7ab437ffb4d3b8d5236a039509b07468bd9e427ebe888a90",
+  "size_f": 470842,
+  "size_m": 140626,
+  "size_t": 18757
+ },
+ {
+  "id": "BG_025_Candy_Forest",
+  "name": "Candy Forest",
+  "file": "BG_025_Candy_Forest.jpg",
+  "sha256": "49dfc6b16b2136f720b70a9d81953c1964e4b92088968df876e196cdf1829942",
+  "size_f": 550191,
+  "size_m": 166803,
+  "size_t": 22420
+ },
+ {
+  "id": "BG_026_Space_Station",
+  "name": "Space Station",
+  "file": "BG_026_Space_Station.jpg",
+  "sha256": "9517796bc93edae80865e1f131b9bde677c47d6321f6a994f797a5c0075c4a1f",
+  "size_f": 457127,
+  "size_m": 125755,
+  "size_t": 15693
+ },
+ {
+  "id": "BG_027_Winter_Day",
+  "name": "Winter Day",
+  "file": "BG_027_Winter_Day.jpg",
+  "sha256": "5c81077a22d1dda46ac5568c084c9ab59fd96bfe012bc332bca2be01c6a4243e",
+  "size_f": 501333,
+  "size_m": 149208,
+  "size_t": 19685
+ },
+ {
+  "id": "BG_028_Magic_Forest",
+  "name": "Magic Forest",
+  "file": "BG_028_Magic_Forest.jpg",
+  "sha256": "9e9c8aad0188981ac109cbc5d2eb9e7b5cb014d9e6b12dfe73e23299266f6a4f",
+  "size_f": 646742,
+  "size_m": 185615,
+  "size_t": 22266
+ },
+ {
+  "id": "BG_029_Tropical_Sunset",
+  "name": "Tropical Sunset",
+  "file": "BG_029_Tropical_Sunset.jpg",
+  "sha256": "27feed6499837efded77f7cb86254764ddd5517ba30f35248d7a06fea0236ad6",
+  "size_f": 463375,
+  "size_m": 130075,
+  "size_t": 16164
+ },
+ {
+  "id": "BG_030_Candy_Village",
+  "name": "Candy Village",
+  "file": "BG_030_Candy_Village.jpg",
+  "sha256": "36b9fd60765fbc8dfd6979f8c7d70b077e134501d8e9253fe908a48466ec0a66",
+  "size_f": 383914,
+  "size_m": 118822,
+  "size_t": 17807
+ },
+ {
+  "id": "BG_031_Observatory",
+  "name": "Observatory",
+  "file": "BG_031_Observatory.jpg",
+  "sha256": "5db8e120c5d63e908bbed84960e6c1c4bf8674e79611f62cf42e8c6981a4e202",
+  "size_f": 350024,
+  "size_m": 99720,
+  "size_t": 13361
+ },
+ {
+  "id": "BG_032_Coral_Ruins",
+  "name": "Coral Ruins",
+  "file": "BG_032_Coral_Ruins.jpg",
+  "sha256": "a20c525a2bb48244bb45a20aad8646cec288b4dcb5bd879eb95ed2ac526a5255",
+  "size_f": 524819,
+  "size_m": 156275,
+  "size_t": 19730
+ },
+ {
+  "id": "BG_033_Space_Studio",
+  "name": "Space Studio",
+  "file": "BG_033_Space_Studio.jpg",
+  "sha256": "e39cfb64ae0a7fca7380725d0f6e7366d60bba9550bae1363715b277b9cd1ad1",
+  "size_f": 412274,
+  "size_m": 123645,
+  "size_t": 17035
+ },
+ {
+  "id": "BG_034_Mountain_Lake",
+  "name": "Mountain Lake",
+  "file": "BG_034_Mountain_Lake.jpg",
+  "sha256": "884ffae5e51edcda930b3108d0faadab5e31633102167deef0ab9789c5bec83d",
+  "size_f": 510588,
+  "size_m": 146797,
+  "size_t": 18315
+ },
+ {
+  "id": "BG_035_Candy_Meadow",
+  "name": "Candy Meadow",
+  "file": "BG_035_Candy_Meadow.jpg",
+  "sha256": "05fcf42b35d7371ccb7080bc7a45d3eba9159d4cf1b8f7b9e16dbc76d6e20189",
+  "size_f": 514083,
+  "size_m": 151049,
+  "size_t": 19305
+ },
+ {
+  "id": "BG_036_Cyberpunk_Plaza",
+  "name": "Cyberpunk Plaza",
+  "file": "BG_036_Cyberpunk_Plaza.jpg",
+  "sha256": "043bd69cd80ade49efd24fe12c15f607a94b7a5d6204fcf5ef6efa2decba5d52",
+  "size_f": 490372,
+  "size_m": 144154,
+  "size_t": 18345
+ },
+ {
+  "id": "BG_037_Coral_Reef",
+  "name": "Coral Reef",
+  "file": "BG_037_Coral_Reef.jpg",
+  "sha256": "2c89c37d8f0de66b489cdf3c0d6b695cdd103dd60a651e8ba583729800448a48",
+  "size_f": 484369,
+  "size_m": 145861,
+  "size_t": 18581
+ },
+ {
+  "id": "BG_038_Egyptian_Desert",
+  "name": "Egyptian Desert",
+  "file": "BG_038_Egyptian_Desert.jpg",
+  "sha256": "fa4a2f08353ba6a87f6f139e49850a8b31a8f56d132cba406f4a6c3bbc69a9fa",
+  "size_f": 498987,
+  "size_m": 140690,
+  "size_t": 17512
+ },
+ {
+  "id": "BG_039_Royal_Hall",
+  "name": "Royal Hall",
+  "file": "BG_039_Royal_Hall.jpg",
+  "sha256": "9e581bbf0ff923e0d9c76ba84156054192cd244a86b97b8c3aad31301306495c",
+  "size_f": 426256,
+  "size_m": 143338,
+  "size_t": 20783
+ },
+ {
+  "id": "BG_040_Toy_Workshop",
+  "name": "Toy Workshop",
+  "file": "BG_040_Toy_Workshop.jpg",
+  "sha256": "5a18da41d6c333425a69055f9ac6afa58e5fedc7c97e971a1c8224d4dff9057d",
+  "size_f": 388723,
+  "size_m": 132752,
+  "size_t": 20551
+ },
+ {
+  "id": "BG_041_Mountain_Adventure",
+  "name": "Mountain Adventure",
+  "file": "BG_041_Mountain_Adventure.jpg",
+  "sha256": "b2505e8af56867b5addc483da382697272b95c3218ab1110c566ba84ee7f3c2f",
+  "size_f": 527658,
+  "size_m": 158639,
+  "size_t": 20348
+ },
+ {
+  "id": "BG_042_Sunset_Overlook",
+  "name": "Sunset Overlook",
+  "file": "BG_042_Sunset_Overlook.jpg",
+  "sha256": "da7d517cc212772d70aecb2d289d9860d9e4fd28361f985909d07c08df6ec9f3",
+  "size_f": 552515,
+  "size_m": 161823,
+  "size_t": 20060
+ },
+ {
+  "id": "BG_043_Jungle_Ruins",
+  "name": "Jungle Ruins",
+  "file": "BG_043_Jungle_Ruins.jpg",
+  "sha256": "84c86b8ffb76b391ac0f246403091303dbbabebaaef61475c4ccb9aa8dba6187",
+  "size_f": 569479,
+  "size_m": 171557,
+  "size_t": 21902
+ },
+ {
+  "id": "BG_044_Treasure_Cove",
+  "name": "Treasure Cove",
+  "file": "BG_044_Treasure_Cove.jpg",
+  "sha256": "8378f8c9932513b619ed8b503d6b0f1d806271da9d0048ac8f1bf53b0b92127c",
+  "size_f": 482941,
+  "size_m": 144346,
+  "size_t": 19153
+ },
+ {
+  "id": "BG_045_Island_Boardwalk",
+  "name": "Island Boardwalk",
+  "file": "BG_045_Island_Boardwalk.jpg",
+  "sha256": "47c0551053c6fa21d573514f0c095c4d433051f27c4700a1a1b135ed7810a642",
+  "size_f": 490788,
+  "size_m": 154436,
+  "size_t": 21682
+ },
+ {
+  "id": "BG_046_Explorer_Terrace",
+  "name": "Explorer Terrace",
+  "file": "BG_046_Explorer_Terrace.jpg",
+  "sha256": "92381a30b859c89cd7d0756829c192f4dab6d9e56279e0845aa5b86f3662e357",
+  "size_f": 517053,
+  "size_m": 157630,
+  "size_t": 21114
+ },
+ {
+  "id": "BG_047_Underwater_Kingdom",
+  "name": "Underwater Kingdom",
+  "file": "BG_047_Underwater_Kingdom.jpg",
+  "sha256": "e48023bc1342e01024b3a088373ba7e519ccf38ee320d72c4ffc13e07062b071",
+  "size_f": 489449,
+  "size_m": 151508,
+  "size_t": 20157
+ },
+ {
+  "id": "BG_048_Rainforest_Bridge",
+  "name": "Rainforest Bridge",
+  "file": "BG_048_Rainforest_Bridge.jpg",
+  "sha256": "bf588044f532b6b5e649b7c5bfae4b6b04767ac06ca82662d84eafec9cfd5a81",
+  "size_f": 548204,
+  "size_m": 165251,
+  "size_t": 21609
+ },
+ {
+  "id": "BG_049_Fantasy_Library",
+  "name": "Fantasy Library",
+  "file": "BG_049_Fantasy_Library.jpg",
+  "sha256": "1f30c402e5e86326cc6b3df5a4160325f505ccb04d403c71baa62040a7b8ed43",
+  "size_f": 475333,
+  "size_m": 146854,
+  "size_t": 19059
+ },
+ {
+  "id": "BG_050_Future_City",
+  "name": "Future City",
+  "file": "BG_050_Future_City.jpg",
+  "sha256": "fd81e19247aa7074b8c80ddf1b03f76194ba09ad5299afb85339e5a00ce8e081",
+  "size_f": 466947,
+  "size_m": 144112,
+  "size_t": 18765
+ },
+ {
+  "id": "BG_051_Space_Deck",
+  "name": "Space Deck",
+  "file": "BG_051_Space_Deck.jpg",
+  "sha256": "0f720be83cb74e4a6821c06ad44c781377819384e3dac7f4e88e8224817c23d2",
+  "size_f": 465913,
+  "size_m": 135958,
+  "size_t": 17719
+ },
+ {
+  "id": "BG_052_Aurora_Observatory",
+  "name": "Aurora Observatory",
+  "file": "BG_052_Aurora_Observatory.jpg",
+  "sha256": "1d78e0935a46e35c43127996c4e5f7682f991cace54fe6dcf9feac761457db22",
+  "size_f": 479169,
+  "size_m": 133786,
+  "size_t": 15982
+ },
+ {
+  "id": "BG_053_Secret_Temple",
+  "name": "Secret Temple",
+  "file": "BG_053_Secret_Temple.jpg",
+  "sha256": "5a757e1eeab99745e06104a2ef9395202673497710ecea9bc559aca78d634dc2",
+  "size_f": 623870,
+  "size_m": 182278,
+  "size_t": 22194
+ },
+ {
+  "id": "BG_054_Castle_Lake",
+  "name": "Castle Lake",
+  "file": "BG_054_Castle_Lake.jpg",
+  "sha256": "8a89f9112508f4ad8c606a3fcadb5ba1c7e0b1f52bf240a3598f3ad7c5b1b46a",
+  "size_f": 563180,
+  "size_m": 166272,
+  "size_t": 20989
+ },
+ {
+  "id": "BG_055_Explorer_Ruins",
+  "name": "Explorer Ruins",
+  "file": "BG_055_Explorer_Ruins.jpg",
+  "sha256": "652dfe28badb3916ba48b52c2a943ecc54082af86f3366e73e786c36b3ce2784",
+  "size_f": 580811,
+  "size_m": 172226,
+  "size_t": 21829
+ },
+ {
+  "id": "BG_056_Cosmic_Crystals",
+  "name": "Cosmic Crystals",
+  "file": "BG_056_Cosmic_Crystals.jpg",
+  "sha256": "909c9a9b413e5cdffcfc284252f0933ea25fb5fb1aa1d6509c06f64abe8e1901",
+  "size_f": 276157,
+  "size_m": 96821,
+  "size_t": 16758
+ },
+ {
+  "id": "BG_057_Football_Arena",
+  "name": "Football Arena",
+  "file": "BG_057_Football_Arena.jpg",
+  "sha256": "933c66e337781994edcc8f18946731ec575a098480acbca3569170200914e7da",
+  "size_f": 220995,
+  "size_m": 75640,
+  "size_t": 12194
+ },
+ {
+  "id": "BG_058_Egyptian_Desert",
+  "name": "Egyptian Desert",
+  "file": "BG_058_Egyptian_Desert.jpg",
+  "sha256": "52a8079fa05a1b5f853ef4439c3e4f2f539ca197d50e7a4de27efb24ec88ceb1",
+  "size_f": 228323,
+  "size_m": 78138,
+  "size_t": 14003
+ },
+ {
+  "id": "BG_059_Coral_Reef",
+  "name": "Coral Reef",
+  "file": "BG_059_Coral_Reef.jpg",
+  "sha256": "2df108e6ebe46783297947fb36ee794da8e04d9936d8e29ca2fa4d6b741f63bb",
+  "size_f": 262227,
+  "size_m": 91474,
+  "size_t": 16688
+ },
+ {
+  "id": "BG_060_Science_Lab",
+  "name": "Science Lab",
+  "file": "BG_060_Science_Lab.jpg",
+  "sha256": "b561e5e7c6fc7a71dcdd227726a5971aa1ed0a1db178d345c752c94faf25cb1f",
+  "size_f": 206865,
+  "size_m": 69910,
+  "size_t": 12900
+ },
+ {
+  "id": "BG_061_Purple_Studio",
+  "name": "Purple Studio",
+  "file": "BG_061_Purple_Studio.jpg",
+  "sha256": "0f96c3e13bf044e66aa2dd8d1f59a46b04f1af5f17b5c68e92f730a6534b82db",
+  "size_f": 215124,
+  "size_m": 64106,
+  "size_t": 9469
+ },
+ {
+  "id": "BG_062_Mountain_Cars",
+  "name": "Mountain Cars",
+  "file": "BG_062_Mountain_Cars.jpg",
+  "sha256": "c41ae498eebf09ea675fbe563982d5f4b3bb2df4fff414595fcce97eec161216",
+  "size_f": 477172,
+  "size_m": 143424,
+  "size_t": 18042
+ },
+ {
+  "id": "BG_063_Dessert_World",
+  "name": "Dessert World",
+  "file": "BG_063_Dessert_World.jpg",
+  "sha256": "ddbd27b574e4dd300f84d7c420d5306f45776167d1071e4a760f30955cc7470b",
+  "size_f": 323121,
+  "size_m": 104674,
+  "size_t": 16580
+ },
+ {
+  "id": "BG_064_Sports_Arena",
+  "name": "Sports Arena",
+  "file": "BG_064_Sports_Arena.jpg",
+  "sha256": "b4e4222edbeeb839314f3509fbf38ad2b48ecf792cdb363b84f2b1f292cd8bff",
+  "size_f": 500841,
+  "size_m": 155950,
+  "size_t": 20350
+ },
+ {
+  "id": "BG_065_Luxury_Studio",
+  "name": "Luxury Studio",
+  "file": "BG_065_Luxury_Studio.jpg",
+  "sha256": "e98773b770f2c2e9104268cf09690609bcfc88138ce2ee7718b7b0fa4f61c8ed",
+  "size_f": 373596,
+  "size_m": 111149,
+  "size_t": 15102
+ },
+ {
+  "id": "BG_066_Future_Studio",
+  "name": "Future Studio",
+  "file": "BG_066_Future_Studio.jpg",
+  "sha256": "4ed1c9c76c6c7faff90d9500a44ba72c038c3e05c2132692e00a17132b176677",
+  "size_f": 387744,
+  "size_m": 117853,
+  "size_t": 16242
+ },
+ {
+  "id": "BG_067_Marble_Studio",
+  "name": "Marble Studio",
+  "file": "BG_067_Marble_Studio.jpg",
+  "sha256": "aec703bb399ee632204b1541f3bdb94f6f00e10c7b86d920c435d74a332a3623",
+  "size_f": 207386,
+  "size_m": 61159,
+  "size_t": 8426
+ },
+ {
+  "id": "BG_068_Blue_Tech_Stage",
+  "name": "Blue Tech Stage",
+  "file": "BG_068_Blue_Tech_Stage.jpg",
+  "sha256": "9b987dff0895da8074cadb6de80b1b83edad43f192744cb66167e0bef7b917f8",
+  "size_f": 206075,
+  "size_m": 64216,
+  "size_t": 10184
+ },
+ {
+  "id": "BG_069_Sports_Challenge",
+  "name": "Sports Challenge",
+  "file": "BG_069_Sports_Challenge.jpg",
+  "sha256": "970ab5a61215b8a584a03448b10222d8b7cf78c5b2c56557ffcec11784b96694",
+  "size_f": 362239,
+  "size_m": 108649,
+  "size_t": 14830
+ },
+ {
+  "id": "BG_070_Pastel_Desserts",
+  "name": "Pastel Desserts",
+  "file": "BG_070_Pastel_Desserts.jpg",
+  "sha256": "e7fd55e0c68caaf48d0e5518e05f97f9c06304ca0020f52b2221e97393703b19",
+  "size_f": 271010,
+  "size_m": 84453,
+  "size_t": 12994
+ },
+ {
+  "id": "BG_071_Neon_Geometry",
+  "name": "Neon Geometry",
+  "file": "BG_071_Neon_Geometry.jpg",
+  "sha256": "aefa48bc8952739146a2585285e60b88040fa4c2ca18b3918849089763cb9c56",
+  "size_f": 151111,
+  "size_m": 47345,
+  "size_t": 8425
+ },
+ {
+  "id": "BG_072_Supercar_Showroom",
+  "name": "Supercar Showroom",
+  "file": "BG_072_Supercar_Showroom.jpg",
+  "sha256": "051a0545c4ad2db37c1d22dc83e35fc95de2bfb62cdce004bff3c5c70fa6503b",
+  "size_f": 244134,
+  "size_m": 75532,
+  "size_t": 11977
+ },
+ {
+  "id": "BG_073_Neon_Tunnel",
+  "name": "Neon Tunnel",
+  "file": "BG_073_Neon_Tunnel.jpg",
+  "sha256": "5c70f6eea8e664cba64a683eda2db208c07240d5875e96f0016a7daa96dbb5a8",
+  "size_f": 227643,
+  "size_m": 70967,
+  "size_t": 10992
+ },
+ {
+  "id": "BG_074_Chocolate_Bakery",
+  "name": "Chocolate Bakery",
+  "file": "BG_074_Chocolate_Bakery.jpg",
+  "sha256": "734a3393f50ab7bb2dc54c0d00fd0edec838f7e6d015cbd56769eca9dcbc0e8a",
+  "size_f": 282966,
+  "size_m": 86988,
+  "size_t": 12875
+ },
+ {
+  "id": "BG_075_Red_Supercar",
+  "name": "Red Supercar",
+  "file": "BG_075_Red_Supercar.jpg",
+  "sha256": "8ddf991b25b2daefe0f546900412b1ef0d72b1925a1710617c3164618018926e",
+  "size_f": 225674,
+  "size_m": 64590,
+  "size_t": 9375
+ },
+ {
+  "id": "BG_076_Dual_Neon_Stage",
+  "name": "Dual Neon Stage",
+  "file": "BG_076_Dual_Neon_Stage.jpg",
+  "sha256": "2efe64742ea544d5eb084e423dfcaf4230a59281a865032fda561389cea98fdd",
+  "size_f": 165845,
+  "size_m": 52295,
+  "size_t": 8616
+ },
+ {
+  "id": "BG_077_Podcast_Studio",
+  "name": "Podcast Studio",
+  "file": "BG_077_Podcast_Studio.jpg",
+  "sha256": "5cca2dedb6b400c2ae24ab53fd8085bcf25c171fde3b234bfa3589cb38aff8f5",
+  "size_f": 285389,
+  "size_m": 80424,
+  "size_t": 11206
+ },
+ {
+  "id": "BG_078_Broadcast_Arena",
+  "name": "Broadcast Arena",
+  "file": "BG_078_Broadcast_Arena.jpg",
+  "sha256": "2e0e08e22dc7d39b20141cfdb3c0eeceee52a8b63b45052fc7be66aad3b37397",
+  "size_f": 241269,
+  "size_m": 70351,
+  "size_t": 10345
+ },
+ {
+  "id": "BG_079_Hexagon_Arena",
+  "name": "Hexagon Arena",
+  "file": "BG_079_Hexagon_Arena.jpg",
+  "sha256": "70788c02a49ef613edb009565e5a411254d819d9a6ff934ae5a16c821ee0775e",
+  "size_f": 240795,
+  "size_m": 74785,
+  "size_t": 11714
+ },
+ {
+  "id": "BG_080_Golden_Stage",
+  "name": "Golden Stage",
+  "file": "BG_080_Golden_Stage.jpg",
+  "sha256": "e6c0045653dcabebdbba82826a60137a608536a06a4de4f17076301ce40cee20",
+  "size_f": 194575,
+  "size_m": 60202,
+  "size_t": 9450
+ },
+ {
+  "id": "BG_081_Enchanted_Forest",
+  "name": "Enchanted Forest",
+  "file": "BG_081_Enchanted_Forest.jpg",
+  "sha256": "acd6ed2dda14b3eb3f453c905dacf690c08268247fe851db4acfc121ff0daede",
+  "size_f": 575850,
+  "size_m": 173978,
+  "size_t": 22193
+ },
+ {
+  "id": "BG_082_Ancient_City",
+  "name": "Ancient City",
+  "file": "BG_082_Ancient_City.jpg",
+  "sha256": "09c86c80f20237314aa51eb0eebcc8acbafe980cf0340be8be7f48caa0dd4fcf",
+  "size_f": 530397,
+  "size_m": 152126,
+  "size_t": 18674
+ },
+ {
+  "id": "BG_083_Cosmic_Galaxy",
+  "name": "Cosmic Galaxy",
+  "file": "BG_083_Cosmic_Galaxy.jpg",
+  "sha256": "692c44d68193586387e3ef92c553c31265d6cd437c8213d2e96bc1d65d0fe5a8",
+  "size_f": 436160,
+  "size_m": 115476,
+  "size_t": 14578
+ },
+ {
+  "id": "BG_084_Coral_Reef",
+  "name": "Coral Reef",
+  "file": "BG_084_Coral_Reef.jpg",
+  "sha256": "1abcc1fac9dfacaadf5c94303dcf92cfd8573e949acd8d65e09285d48790f9ec",
+  "size_f": 549396,
+  "size_m": 164863,
+  "size_t": 20842
+ },
+ {
+  "id": "BG_085_Brick_World",
+  "name": "Brick World",
+  "file": "BG_085_Brick_World.jpg",
+  "sha256": "cc002f769a9a330ababd7cf772812de582e753daacc13b23dc32b3467d0420e0",
+  "size_f": 391552,
+  "size_m": 133429,
+  "size_t": 21047
+ },
+ {
+  "id": "BG_086_Paper_Landscape",
+  "name": "Paper Landscape",
+  "file": "BG_086_Paper_Landscape.jpg",
+  "sha256": "aecfca9f0e62ad742803a34bb977bd8db16f0bdf93cebc8daa87de16e7f7997d",
+  "size_f": 459989,
+  "size_m": 120390,
+  "size_t": 16000
+ },
+ {
+  "id": "BG_087_Ocean_Clear",
+  "name": "Ocean Clear",
+  "file": "BG_087_Ocean_Clear.jpg",
+  "sha256": "d346a25f97f7e05e7196cf6a626f3b30f45f023ee721fb06f4fabe41823824f8",
+  "size_f": 420388,
+  "size_m": 126284,
+  "size_t": 16130
+ },
+ {
+  "id": "BG_088_Space_Clear",
+  "name": "Space Clear",
+  "file": "BG_088_Space_Clear.jpg",
+  "sha256": "4308f429e9fc93e0ff139b10ee2e89ca15826c070f1dbbe8f8b9a4bc2770e8dc",
+  "size_f": 288354,
+  "size_m": 83241,
+  "size_t": 11902
+ },
+ {
+  "id": "BG_089_Ancient_Plaza",
+  "name": "Ancient Plaza",
+  "file": "BG_089_Ancient_Plaza.jpg",
+  "sha256": "809c6308a2b4eb733bb7e051af98190faca0621d47a45a7867b3d3dce2a4a577",
+  "size_f": 521077,
+  "size_m": 144541,
+  "size_t": 16837
+ },
+ {
+  "id": "BG_090_Forest_Clear",
+  "name": "Forest Clear",
+  "file": "BG_090_Forest_Clear.jpg",
+  "sha256": "82448b8d0f22d2d16a48b95c5475790a13c27eb8cdb448cdfdc109680ac69b81",
+  "size_f": 507387,
+  "size_m": 150704,
+  "size_t": 19412
+ },
+ {
+  "id": "BG_091_Paper_Garden",
+  "name": "Paper Garden",
+  "file": "BG_091_Paper_Garden.jpg",
+  "sha256": "620628d56600bd13f22661113f5d4c53ff5e25359262b6080bda69880f0e185b",
+  "size_f": 352369,
+  "size_m": 87137,
+  "size_t": 11388
+ },
+ {
+  "id": "BG_092_Brick_Kingdom",
+  "name": "Brick Kingdom",
+  "file": "BG_092_Brick_Kingdom.jpg",
+  "sha256": "e65bcdd02d061945bd874ced4225ef5dccee5625a1c0b337bea29a6afac4c16a",
+  "size_f": 337443,
+  "size_m": 111040,
+  "size_t": 17207
+ },
+ {
+  "id": "BG_093_Egypt",
+  "name": "Egypt",
+  "file": "BG_093_Egypt.jpg",
+  "sha256": "cc876f353e351a467136c5abb66619987983d4c00d5abe106727b52a09fa2845",
+  "size_f": 217157,
+  "size_m": 75255,
+  "size_t": 13801
+ },
+ {
+  "id": "BG_094_Winter_Village",
+  "name": "Winter Village",
+  "file": "BG_094_Winter_Village.jpg",
+  "sha256": "842a909a7289611eb5db3efa37bed14962824587155038b607a459ef8aa50472",
+  "size_f": 286865,
+  "size_m": 100770,
+  "size_t": 19025
+ },
+ {
+  "id": "BG_095_Crystal_Cave",
+  "name": "Crystal Cave",
+  "file": "BG_095_Crystal_Cave.jpg",
+  "sha256": "910512f706e57246856420006bdb7af6182fef1801444b25c858961640fa0c0e",
+  "size_f": 244140,
+  "size_m": 84263,
+  "size_t": 14644
+ },
+ {
+  "id": "BG_096_Pirate_Bay",
+  "name": "Pirate Bay",
+  "file": "BG_096_Pirate_Bay.jpg",
+  "sha256": "e1719b823b60da75872f0c8507a3c74d0ea9f89dae4fd979961f2831eb1355d6",
+  "size_f": 247522,
+  "size_m": 86726,
+  "size_t": 16258
+ },
+ {
+  "id": "BG_097_Planet_Horizon",
+  "name": "Planet Horizon",
+  "file": "BG_097_Planet_Horizon.jpg",
+  "sha256": "dbca963b8f63234e8c1101e145554ef2c923fba3e15dbc426901a12b0aadfcd8",
+  "size_f": 211141,
+  "size_m": 73598,
+  "size_t": 12667
+ },
+ {
+  "id": "BG_098_Brick_Castle",
+  "name": "Brick Castle",
+  "file": "BG_098_Brick_Castle.jpg",
+  "sha256": "ca3f4320ca9b08d756d3773052aa4099b3a5b97bbebe1704b34956a07ee433f9",
+  "size_f": 203808,
+  "size_m": 71346,
+  "size_t": 14363
+ },
+ {
+  "id": "BG_099_Paper_Countryside",
+  "name": "Paper Countryside",
+  "file": "BG_099_Paper_Countryside.jpg",
+  "sha256": "ece16dec5a1ead0685ac429acf4da9efb82d608e27291ce67eac32f246bf6851",
+  "size_f": 250304,
+  "size_m": 89017,
+  "size_t": 15088
+ },
+ {
+  "id": "BG_100_Carnival",
+  "name": "Carnival",
+  "file": "BG_100_Carnival.jpg",
+  "sha256": "a44e0efa94a43b38a946a7264b82a3fd9b2dacbdd082a1ccfb1be0de4f66257c",
+  "size_f": 267705,
+  "size_m": 93837,
+  "size_t": 17840
+ },
+ {
+  "id": "BG_101_Business",
+  "name": "Business",
+  "file": "BG_101_Business.jpg",
+  "sha256": "8c942daa465eb7f2ec264094cc40bbaf405a67e4abc58de0d56ee619deddae34",
+  "size_f": 238362,
+  "size_m": 72755,
+  "size_t": 10509
+ },
+ {
+  "id": "BG_102_Detective",
+  "name": "Detective",
+  "file": "BG_102_Detective.jpg",
+  "sha256": "7ae65b4724c09d7879110b1f2338754fc17753a5e4dbb42a1e1dd43d11eb4f33",
+  "size_f": 325673,
+  "size_m": 84488,
+  "size_t": 11200
+ },
+ {
+  "id": "BG_103_Minimal",
+  "name": "Minimal",
+  "file": "BG_103_Minimal.jpg",
+  "sha256": "5d1437951a3284b18e8d4e2f1ecf252327026375e7d92278582326b7b5256463",
+  "size_f": 92016,
+  "size_m": 25994,
+  "size_t": 4779
+ },
+ {
+  "id": "BG_104_Education",
+  "name": "Education",
+  "file": "BG_104_Education.jpg",
+  "sha256": "a6a0b8b31a3a9213fc7f9e2951240c606fcc681ec02ab97fe860493dd8771eb5",
+  "size_f": 230769,
+  "size_m": 73180,
+  "size_t": 11385
+ },
+ {
+  "id": "BG_105_Technology",
+  "name": "Technology",
+  "file": "BG_105_Technology.jpg",
+  "sha256": "dbecac13effea0f1d0493f65b8cf0f6d792266c397152a8b81c9aab01069623e",
+  "size_f": 269080,
+  "size_m": 83183,
+  "size_t": 11886
+ },
+ {
+  "id": "BG_106_Racing",
+  "name": "Racing",
+  "file": "BG_106_Racing.jpg",
+  "sha256": "8edf4b15ba07954231a21f12305267caaf9f1634a9a1f091a34c4e62f7516e9e",
+  "size_f": 241867,
+  "size_m": 74569,
+  "size_t": 11092
+ },
+ {
+  "id": "BG_107_Chocolate",
+  "name": "Chocolate",
+  "file": "BG_107_Chocolate.jpg",
+  "sha256": "2c2fc3c9842299ed0dc4111342d0cfed7d7372fd6926459f8f860f3a859f8aee",
+  "size_f": 388617,
+  "size_m": 125815,
+  "size_t": 19119
+ },
+ {
+  "id": "BG_108_Candy_Forest",
+  "name": "Candy Forest",
+  "file": "BG_108_Candy_Forest.jpg",
+  "sha256": "d094d0b174de1e8a2158b46b9196527a26bba7590739f5fce9417df238017470",
+  "size_f": 438112,
+  "size_m": 139163,
+  "size_t": 20276
+ },
+ {
+  "id": "BG_109_Gummy",
+  "name": "Gummy",
+  "file": "BG_109_Gummy.jpg",
+  "sha256": "a597c15cd4c93a0cd7af0099c1aaae8679f86d27afdb16ebe3e1aeabc4f9788b",
+  "size_f": 449483,
+  "size_m": 140032,
+  "size_t": 19416
+ },
+ {
+  "id": "BG_110_Ice_Cream",
+  "name": "Ice Cream",
+  "file": "BG_110_Ice_Cream.jpg",
+  "sha256": "f5b086808f9d564986904ddac357b9d941f179ab834c085b32045323f3db6c58",
+  "size_f": 416135,
+  "size_m": 133401,
+  "size_t": 19213
+ },
+ {
+  "id": "BG_111_Mushroom",
+  "name": "Mushroom",
+  "file": "BG_111_Mushroom.jpg",
+  "sha256": "22ad0fa8516d752af872d9f7a1bca98667a345f46c587a521d89c6c79fdbb55e",
+  "size_f": 485060,
+  "size_m": 156564,
+  "size_t": 22165
+ },
+ {
+  "id": "BG_112_Toyland",
+  "name": "Toyland",
+  "file": "BG_112_Toyland.jpg",
+  "sha256": "1917a2eb56c79b5dd7b6f314ff3a2216e5e9bf56932ac1f52ace3ef776700e35",
+  "size_f": 425437,
+  "size_m": 136035,
+  "size_t": 20575
+ },
+ {
+  "id": "BG_113_Fruit",
+  "name": "Fruit",
+  "file": "BG_113_Fruit.jpg",
+  "sha256": "90225e7d2e622be08b44b1132559935c7ac9970803d88ed1ad941ccc289610dc",
+  "size_f": 512482,
+  "size_m": 167055,
+  "size_t": 23574
+ },
+ {
+  "id": "BG_114_Balloons",
+  "name": "Balloons",
+  "file": "BG_114_Balloons.jpg",
+  "sha256": "f977d8b7bf777451b0ee2f69f7e29ab987c1d479df4bd68b8a1ec2f4b3d07c86",
+  "size_f": 417996,
+  "size_m": 135112,
+  "size_t": 19939
+ },
+ {
+  "id": "BG_115_Cookies",
+  "name": "Cookies",
+  "file": "BG_115_Cookies.jpg",
+  "sha256": "d5ffc714d5bfdda5d79c22148479745e893dedfb7db5790c866845555a0ac651",
+  "size_f": 419952,
+  "size_m": 129801,
+  "size_t": 19209
+ },
+ {
+  "id": "BG_116_Rainbow",
+  "name": "Rainbow",
+  "file": "BG_116_Rainbow.jpg",
+  "sha256": "5dc48e26c80e623cd8b2ddbee65a86ccb691337dfb454751f622535d7550f457",
+  "size_f": 277103,
+  "size_m": 91123,
+  "size_t": 14789
+ },
+ {
+  "id": "BG_117_Animals",
+  "name": "Animals",
+  "file": "BG_117_Animals.jpg",
+  "sha256": "8df062bdd4d47a13608743b552e19d88f92c684b58fbc313f1ef9174599dc988",
+  "size_f": 483727,
+  "size_m": 152854,
+  "size_t": 21171
+ },
+ {
+  "id": "BG_118_Waterpark",
+  "name": "Waterpark",
+  "file": "BG_118_Waterpark.jpg",
+  "sha256": "e6646f8aef5890d04106d4d26625ef175cce74d0e37223e464f6edeed5230f29",
+  "size_f": 422641,
+  "size_m": 133569,
+  "size_t": 18786
+ },
+ {
+  "id": "BG_119_Donuts",
+  "name": "Donuts",
+  "file": "BG_119_Donuts.jpg",
+  "sha256": "69c530ca16d0362b6a8a322a22bc4a27b8597ed28d44434e03a98d135d05c5dc",
+  "size_f": 358884,
+  "size_m": 115386,
+  "size_t": 17405
+ },
+ {
+  "id": "BG_120_Caramel",
+  "name": "Caramel",
+  "file": "BG_120_Caramel.jpg",
+  "sha256": "082af4ce89990282848070c210406637b8af96e30b5de30a9ec71dca298b7aa8",
+  "size_f": 345463,
+  "size_m": 108287,
+  "size_t": 16086
+ },
+ {
+  "id": "BG_121_Dinosaur",
+  "name": "Dinosaur",
+  "file": "BG_121_Dinosaur.jpg",
+  "sha256": "3fbc93d3c3961a6bed4b71cc64b539b1d18eb80ca7a6b36bbcc555fb4fa0d1a6",
+  "size_f": 573640,
+  "size_m": 179289,
+  "size_t": 23400
+ },
+ {
+  "id": "BG_122_Underwater",
+  "name": "Underwater",
+  "file": "BG_122_Underwater.jpg",
+  "sha256": "d32615852c78834e8123a676490618ad1dd514b4da3353b88ac78368b8a8c0b2",
+  "size_f": 536056,
+  "size_m": 169068,
+  "size_t": 23216
+ },
+ {
+  "id": "BG_123_Zoo",
+  "name": "Zoo",
+  "file": "BG_123_Zoo.jpg",
+  "sha256": "f462b055016c59b4a194f5a946c040baea93fc4e03d1718ffba918879f5b89d2",
+  "size_f": 572033,
+  "size_m": 181050,
+  "size_t": 24317
+ },
+ {
+  "id": "BG_124_Robot_City",
+  "name": "Robot City",
+  "file": "BG_124_Robot_City.jpg",
+  "sha256": "958f50bbb0a210fb3632ddc2e27a0961fb304776126f904defea39fd52f539d6",
+  "size_f": 442324,
+  "size_m": 151075,
+  "size_t": 23499
+ },
+ {
+  "id": "BG_125_Space",
+  "name": "Space",
+  "file": "BG_125_Space.jpg",
+  "sha256": "0468b734e8d5057bf8dcf6f17ab3e29c4cb1b8dd03c1a957903e5c86be93efdb",
+  "size_f": 496319,
+  "size_m": 154208,
+  "size_t": 21026
+ },
+ {
+  "id": "BG_126_Penguin_City",
+  "name": "Penguin City",
+  "file": "BG_126_Penguin_City.jpg",
+  "sha256": "0e7639e545d107fdc56b763ff566e25db8add3dca69ba82ad7f5ce83abcb7c93",
+  "size_f": 474688,
+  "size_m": 153912,
+  "size_t": 22016
+ },
+ {
+  "id": "BG_127_Fairy_Village",
+  "name": "Fairy Village",
+  "file": "BG_127_Fairy_Village.jpg",
+  "sha256": "8fa154309c8e1d20b743234004cd4ab0dd49d0ee22cf833cd780b8750b2c1320",
+  "size_f": 576045,
+  "size_m": 181256,
+  "size_t": 24372
+ },
+ {
+  "id": "BG_128_Butterfly",
+  "name": "Butterfly",
+  "file": "BG_128_Butterfly.jpg",
+  "sha256": "5bcd5ffd80c4dea6ff9201ae8821cc4dd7a61fe1f291a0f81433f5b5ba320b98",
+  "size_f": 620980,
+  "size_m": 193140,
+  "size_t": 25476
+ },
+ {
+  "id": "BG_129_Dragon_Valley",
+  "name": "Dragon Valley",
+  "file": "BG_129_Dragon_Valley.jpg",
+  "sha256": "b54c1fa2a7044696c5cab8eeef0a14b4496c7b13db3d2795056600c61f649341",
+  "size_f": 583909,
+  "size_m": 178817,
+  "size_t": 24386
+ },
+ {
+  "id": "BG_130_Farm",
+  "name": "Farm",
+  "file": "BG_130_Farm.jpg",
+  "sha256": "053a463ee11f50f46d0473477b18fd3b3bfcf21d34fa430b3c0470e3bb1f5455",
+  "size_f": 497250,
+  "size_m": 159052,
+  "size_t": 23009
+ },
+ {
+  "id": "BG_131_Pirate_Island",
+  "name": "Pirate Island",
+  "file": "BG_131_Pirate_Island.jpg",
+  "sha256": "bcb680108f37743c5f1fb6f1bba7dc1bdaad4a7f53f97ef7dc4c722894ba0c27",
+  "size_f": 470485,
+  "size_m": 146858,
+  "size_t": 21407
+ },
+ {
+  "id": "BG_132_Crystal_Cave",
+  "name": "Crystal Cave",
+  "file": "BG_132_Crystal_Cave.jpg",
+  "sha256": "08d511a739148828ff91ecc8ea3e261155d94dbb761a056e377347f9dec4684d",
+  "size_f": 504622,
+  "size_m": 149375,
+  "size_t": 20009
+ },
+ {
+  "id": "BG_133_Popcorn",
+  "name": "Popcorn",
+  "file": "BG_133_Popcorn.jpg",
+  "sha256": "c00fcfac735a53cbb2f96452b92adbc3329c12c31a284a5d4862bdb0d3beada2",
+  "size_f": 403382,
+  "size_m": 122506,
+  "size_t": 17807
+ },
+ {
+  "id": "BG_134_Pizza",
+  "name": "Pizza",
+  "file": "BG_134_Pizza.jpg",
+  "sha256": "62b7ca8adf7cc4e55056323372ba0bf64ff7cadadbf1e2ebaa5950fba6a22197",
+  "size_f": 410569,
+  "size_m": 130197,
+  "size_t": 19332
+ },
+ {
+  "id": "BG_135_Bricks",
+  "name": "Bricks",
+  "file": "BG_135_Bricks.jpg",
+  "sha256": "c905750f9ebb366e7d9e2d673281a91ae2d4e05f8d6d54716c0aab6fc1d6fc42",
+  "size_f": 261131,
+  "size_m": 87385,
+  "size_t": 14929
+ },
+ {
+  "id": "BG_136_Pencils",
+  "name": "Pencils",
+  "file": "BG_136_Pencils.jpg",
+  "sha256": "2d99b22e24da9a9324358ce3ec98ac2c111cb95bcb81adad01187a232c94a8f9",
+  "size_f": 404002,
+  "size_m": 123352,
+  "size_t": 18352
+ },
+ {
+  "id": "BG_137_Cars",
+  "name": "Cars",
+  "file": "BG_137_Cars.jpg",
+  "sha256": "20c5fb992013c8e5a064647b002aee77c613dd3f389b8be7a9fc4df54b7642b1",
+  "size_f": 423670,
+  "size_m": 134475,
+  "size_t": 19821
+ },
+ {
+  "id": "BG_138_Cotton_Candy",
+  "name": "Cotton Candy",
+  "file": "BG_138_Cotton_Candy.jpg",
+  "sha256": "7a81ad489f78b8b00aab2cad5d8913e4782c425b6aff62632d5eb7aaa2d4f318",
+  "size_f": 328206,
+  "size_m": 98537,
+  "size_t": 14003
+ },
+ {
+  "id": "BG_139_Circus",
+  "name": "Circus",
+  "file": "BG_139_Circus.jpg",
+  "sha256": "afde20a4a0c06e64307b0db465e5c5fc1905e848c73dfc970c560e6b672d07dc",
+  "size_f": 312904,
+  "size_m": 109264,
+  "size_t": 19322
+ },
+ {
+  "id": "BG_140_Fruit_Forest",
+  "name": "Fruit Forest",
+  "file": "BG_140_Fruit_Forest.jpg",
+  "sha256": "4ce25ba0738b1e58adedae7fe7e4cd30b060b91357a08c0a2609e25a0a15e66a",
+  "size_f": 317578,
+  "size_m": 109479,
+  "size_t": 19245
+ },
+ {
+  "id": "BG_141",
+  "name": "141",
+  "file": "BG_141.jpg",
+  "sha256": "84855f45b0a937bc6b7f1fa346a4ef352c12b18a84b2d72cefaaa30d53ab71d0",
+  "size_f": 369867,
+  "size_m": 112346,
+  "size_t": 16503
+ },
+ {
+  "id": "BG_142",
+  "name": "142",
+  "file": "BG_142.jpg",
+  "sha256": "a533c49619560d6cb07e352eb2c0f855e7a2a05f88356993aebc2a5bef8e1eca",
+  "size_f": 365250,
+  "size_m": 115445,
+  "size_t": 17147
+ },
+ {
+  "id": "BG_143",
+  "name": "143",
+  "file": "BG_143.jpg",
+  "sha256": "05cb92536987d704ed65d9408544916c02ee1ef6826872cd33e7a2f7929329a3",
+  "size_f": 319919,
+  "size_m": 107538,
+  "size_t": 18088
+ },
+ {
+  "id": "BG_144",
+  "name": "144",
+  "file": "BG_144.jpg",
+  "sha256": "869c54f322affca37b9a3aeed230856087da128fdf4d5238b5701f182f8f4773",
+  "size_f": 502313,
+  "size_m": 147394,
+  "size_t": 19679
+ },
+ {
+  "id": "BG_145",
+  "name": "145",
+  "file": "BG_145.jpg",
+  "sha256": "869dd2bf7718fb8ec3d43defd5d8c249444760cf750e3cde58bd8dfb029d3451",
+  "size_f": 463107,
+  "size_m": 138389,
+  "size_t": 19713
+ },
+ {
+  "id": "BG_146",
+  "name": "146",
+  "file": "BG_146.jpg",
+  "sha256": "99540cad650a7b23fc0690c0f7a67478641dc2112809fa78193689e720b44f39",
+  "size_f": 342261,
+  "size_m": 105251,
+  "size_t": 15322
+ },
+ {
+  "id": "BG_147",
+  "name": "147",
+  "file": "BG_147.jpg",
+  "sha256": "ca8597f1691cdd1a4e41fdaf206a2cfe8841328bbbad16dfd68a2fd48514c892",
+  "size_f": 417294,
+  "size_m": 131566,
+  "size_t": 18666
+ },
+ {
+  "id": "BG_148",
+  "name": "148",
+  "file": "BG_148.jpg",
+  "sha256": "4c46d2286c5d86b30a8e037bf53f125d2c38dea579fbb5ddb8c83d57b8ea4cbd",
+  "size_f": 433289,
+  "size_m": 132683,
+  "size_t": 19155
+ },
+ {
+  "id": "BG_149",
+  "name": "149",
+  "file": "BG_149.jpg",
+  "sha256": "e44e2f9aa1811dd9de4c06fc848dc85c7b7958c0e2262b84a846a2aa46c204ea",
+  "size_f": 403200,
+  "size_m": 126996,
+  "size_t": 18679
+ },
+ {
+  "id": "BG_150",
+  "name": "150",
+  "file": "BG_150.jpg",
+  "sha256": "7e0ebe4dc9c5177bd0adf7308c71234a3b4c867fed33afc160e3080fe06d4df3",
+  "size_f": 356583,
+  "size_m": 118665,
+  "size_t": 18463
+ },
+ {
+  "id": "BG_151",
+  "name": "151",
+  "file": "BG_151.jpg",
+  "sha256": "d76241f0f0ed328247d674f93ada85fd5297da84f3110d23bee78100f0048c23",
+  "size_f": 434884,
+  "size_m": 133755,
+  "size_t": 19400
+ },
+ {
+  "id": "BG_152",
+  "name": "152",
+  "file": "BG_152.jpg",
+  "sha256": "12beaf158a3a1e51574375557059b99940b6583b45a0e161b6e57a52460dcb31",
+  "size_f": 464748,
+  "size_m": 144557,
+  "size_t": 20067
+ },
+ {
+  "id": "BG_153",
+  "name": "153",
+  "file": "BG_153.jpg",
+  "sha256": "612a94bc4345b9e8e607b1baaef045ef6befece706093a893a47f3457dcbe040",
+  "size_f": 524779,
+  "size_m": 171246,
+  "size_t": 24142
+ },
+ {
+  "id": "BG_154",
+  "name": "154",
+  "file": "BG_154.jpg",
+  "sha256": "5ff1ba64f233cd84002321407c0076a95ad7cbc70232490890bf2edad5653b76",
+  "size_f": 545545,
+  "size_m": 174982,
+  "size_t": 23326
+ },
+ {
+  "id": "BG_155",
+  "name": "155",
+  "file": "BG_155.jpg",
+  "sha256": "0851ad7a75415b086fa4ff25c5b6c36d51cf51c7d98057f92c8fdc54bb9f8141",
+  "size_f": 517084,
+  "size_m": 169690,
+  "size_t": 23448
+ }
+]
