@@ -1,13 +1,13 @@
 {
- "version": "8.9.2",
+ "version": "8.9.3",
  "date": "2026-12-10",
  "notes": [
-  "8.9.2: diktor paneli Mashina brendidagidek (Matematika, Farqlisini toping), fon/shablon/taymer kartalarida Tanlash tugmasi, fon rasmlari kompyuter va telefon ilovasida ko'rinadi, eski shablonlar kartalari to'g'ri va tiniq"
+  "8.9.3: tanlangan fon klassik dizaynda va eski shablonlarda ham videoga tushadi; Tejamkor rejim kompyuterda o'zi yoqilmaydi"
  ],
- "file": "videora-8.9.2.bin",
- "sig": "HMrM/+XWTCbU3Fv9ZccF72j9ble4Sox0pUpx0ttzrCoCu+rzrh0ES8jhiW/Ebh7763D0tHOPxv5VZsp+3iHNcA==",
- "size": 25142291,
- "sha256": "13c6ed74b80391d3e41546cf98e063579a0dce893737a9e679b0f589e3f502af",
+ "file": "videora-8.9.3.bin",
+ "sig": "GPRZclyKcPe3YjJRWEQlJTndb1gnZTQV89hV3pymfpqCDr653tKFQrMVpDhisPzKokDxCbM4PIUCHW+meiigVQ==",
+ "size": 25144885,
+ "sha256": "f197a5b534b39df31e11e8ca34541133cdde59c3b9eb1c8648b3587050ffdf63",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
