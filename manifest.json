@@ -1,13 +1,13 @@
 {
- "version": "8.9.1",
+ "version": "8.9.2",
  "date": "2026-12-10",
  "notes": [
-  "8.9.1: Pro savol ekrani (yorqin harakatlanuvchi fonlar, katta javob tugmalari), 60 shablonga fonlar, Farqlisini toping uchun 60 yangi obyekt, tiniq ko'rish, musiqa kutubxonasi EXE/APK'da ishlaydi, personaj savol ekranida, dizayn muharriri, 5 til shriftlari, qisqa bosqich kartalari"
+  "8.9.2: diktor paneli Mashina brendidagidek (Matematika, Farqlisini toping), fon/shablon/taymer kartalarida Tanlash tugmasi, fon rasmlari kompyuter va telefon ilovasida ko'rinadi, eski shablonlar kartalari to'g'ri va tiniq"
  ],
- "file": "videora-8.9.1.bin",
- "sig": "o0ZZTKSRV7NXMtym+K5PYwi9Br7HAp0VncEkAKeSpBPIfF2Rpv1NKwGay8E/f1HRS45EuLoUjP9YnN/SxFc6Yg==",
- "size": 25126992,
- "sha256": "af5dceb0b407e366a59f7f2464d06f22cc2d300a2e2968ba57cb19893ca7abe8",
+ "file": "videora-8.9.2.bin",
+ "sig": "HMrM/+XWTCbU3Fv9ZccF72j9ble4Sox0pUpx0ttzrCoCu+rzrh0ES8jhiW/Ebh7763D0tHOPxv5VZsp+3iHNcA==",
+ "size": 25142291,
+ "sha256": "13c6ed74b80391d3e41546cf98e063579a0dce893737a9e679b0f589e3f502af",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
