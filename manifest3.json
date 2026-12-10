@@ -1,13 +1,13 @@
 {
- "version": "8.9.3",
+ "version": "8.9.4",
  "date": "2026-12-10",
  "notes": [
-  "8.9.3: tanlangan fon klassik dizaynda va eski shablonlarda ham videoga tushadi; Tejamkor rejim kompyuterda o'zi yoqilmaydi"
+  "8.9.4: 3 premium skin (Candy 3D, Neon Galaxy, Jungle Adventure), eski shablonlar Pro ko'rinishda, gc kirish/yakun skin foni, subtitr faqat savolda"
  ],
- "file": "videora-8.9.3.bin",
- "sig": "GPRZclyKcPe3YjJRWEQlJTndb1gnZTQV89hV3pymfpqCDr653tKFQrMVpDhisPzKokDxCbM4PIUCHW+meiigVQ==",
- "size": 25144885,
- "sha256": "f197a5b534b39df31e11e8ca34541133cdde59c3b9eb1c8648b3587050ffdf63",
+ "file": "videora-8.9.4.bin",
+ "sig": "zRE2uI9096B8CJ8A8YCat+7JKkb/bzU7fsGU/gEattb5s443fea4JxCqy3jVCkX/LjbK6Z+q7e/ddZmPpfyKAQ==",
+ "size": 25211020,
+ "sha256": "979e0fc59adcce12bd3b3752c6f7e03078ced8fd8c18c17f71d76a3314900d2f",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
