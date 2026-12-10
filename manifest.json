@@ -1,13 +1,13 @@
 {
- "version": "8.9.4",
+ "version": "8.9.5",
  "date": "2026-12-10",
  "notes": [
-  "8.9.4: 3 premium skin (Candy 3D, Neon Galaxy, Jungle Adventure), eski shablonlar Pro ko'rinishda, gc kirish/yakun skin foni, subtitr faqat savolda"
+  "8.9.5: tayyor videoni saqlash telefon va kompyuterda tuzatildi; 3 yangi premium shablon (Soft Clay 3D, Black & Gold, Ocean Fantasy)"
  ],
- "file": "videora-8.9.4.bin",
- "sig": "zRE2uI9096B8CJ8A8YCat+7JKkb/bzU7fsGU/gEattb5s443fea4JxCqy3jVCkX/LjbK6Z+q7e/ddZmPpfyKAQ==",
- "size": 25211020,
- "sha256": "979e0fc59adcce12bd3b3752c6f7e03078ced8fd8c18c17f71d76a3314900d2f",
+ "file": "videora-8.9.5.bin",
+ "sig": "TsdbZ2J69Op1cOW/ahASUWllrEr3GlzQiIBP06nQ99ZKGv+XN1iHiirmU6S0++RGsLUxxQSGWd9OCYEcNTDgHQ==",
+ "size": 25257519,
+ "sha256": "b248a4320a1994acc2d489e09bf2b61ad24179332c90eec7b97f8ac5b12a029e",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
