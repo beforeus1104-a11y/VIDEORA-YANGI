@@ -1,13 +1,13 @@
 {
- "version": "8.9.0",
- "date": "2026-12-09",
+ "version": "8.9.1",
+ "date": "2026-12-10",
  "notes": [
-  "8.9.0: 60 ta quiz shabloni, 40 taymer, 80 o'tish effekti, Audio Engine V2 (mikser, normalizatsiya, 8 voqea effekti, subtitrlar), Premium Audio Library (120 audio), 20 ta canvas shablon"
+  "8.9.1: Pro savol ekrani (yorqin harakatlanuvchi fonlar, katta javob tugmalari), 60 shablonga fonlar, Farqlisini toping uchun 60 yangi obyekt, tiniq ko'rish, musiqa kutubxonasi EXE/APK'da ishlaydi, personaj savol ekranida, dizayn muharriri, 5 til shriftlari, qisqa bosqich kartalari"
  ],
- "file": "videora-8.9.0.bin",
- "sig": "4OpRWbfj/eH0yLS7ag/HkPu/EeL+4fT/1YvcXIdfa7mJc+1HMPfIC2xmnsJz9Wn3rmeEUpb4xWWOBdEDNeEJow==",
- "size": 22438050,
- "sha256": "116e13d50cbaf5fc773def60e031a2699137c198435c5fe689c0d68841f5d14d",
+ "file": "videora-8.9.1.bin",
+ "sig": "o0ZZTKSRV7NXMtym+K5PYwi9Br7HAp0VncEkAKeSpBPIfF2Rpv1NKwGay8E/f1HRS45EuLoUjP9YnN/SxFc6Yg==",
+ "size": 25126992,
+ "sha256": "af5dceb0b407e366a59f7f2464d06f22cc2d300a2e2968ba57cb19893ca7abe8",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
