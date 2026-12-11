@@ -1,15 +1,14 @@
 {
- "version": "8.9.7",
- "date": "2026-12-10",
+ "version": "8.9.8",
+ "date": "2026-12-11",
  "notes": [
-  "ChatGPT/Gemini ro'yxatini joylashda uzun nomli qahramonlar (Skibidi, Trevor Henderson va h.k.) endi tushib qolmaydi",
-  "Nom chegarasi 7 so'z/70 belgidan 12 so'z/90 belgiga kengaytirildi",
-  "Telefon brauzerida video saqlash (Web Share) — 8.9.6 bilan bir xil",
-  "Boshqa funksiyalar o'zgarmagan"
+  "Detektiv quiz montaj oynasi telefonda endi yuqoriga-pastga silliq suriladi (ichki scroll to'sig'i olib tashlandi)",
+  "Tayyor videoni saqlash telefonda ishonchli: ko'prik xato bersa Web Share orqali galereyaga saqlanadi (2-3 marta bosish shart emas)",
+  "Boshqa funksiyalar 8.9.7 bilan bir xil"
  ],
- "file": "videora-8.9.7.bin",
- "sig": "MMJ4ivPn9xp28SIV85R31viMZaSR4GQd9C+QsQFWejl/c96Ery8qHCXCfqXYBpOJX6bLH+pLncopm98EdGscyw==",
- "size": 25258316,
- "sha256": "d4f564266fe3f2e42c9136b9464737a937cec8ef3643edf54f07922f61a3fccb",
+ "file": "videora-8.9.8.bin",
+ "sig": "i6MkCVy6eKc4pquhfBrT9bEFIXmuSI96pvs8TAJit5vo7PGx4N4TJ+yfsPIALGXIKKPWQ4wF5zUc0S89+AbcKg==",
+ "size": 25258299,
+ "sha256": "0071826e45f0a4754a801b0453d95ee0be9b749803fb1f74770530ba2ac52f19",
  "full": false
 }
