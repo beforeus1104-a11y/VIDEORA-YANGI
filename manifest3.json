@@ -1,14 +1,14 @@
 {
- "version": "8.9.8",
+ "version": "8.9.9",
  "date": "2026-12-11",
  "notes": [
-  "Detektiv quiz montaj oynasi telefonda endi yuqoriga-pastga silliq suriladi (ichki scroll to'sig'i olib tashlandi)",
-  "Tayyor videoni saqlash telefonda ishonchli: ko'prik xato bersa Web Share orqali galereyaga saqlanadi (2-3 marta bosish shart emas)",
-  "Boshqa funksiyalar 8.9.7 bilan bir xil"
+  "Matematik quiz va Farqlisini topingda eski telefon/WebView'da ham video yasaladi: WebCodecs yo'q bo'lsa real vaqtda WEBM yoziladi (ilgari ishlamasdi)",
+  "WebCodecs bor qurilmalarda avvalgidek tez MP4 — o'zgarishsiz",
+  "Boshqa funksiyalar 8.9.8 bilan bir xil"
  ],
- "file": "videora-8.9.8.bin",
- "sig": "i6MkCVy6eKc4pquhfBrT9bEFIXmuSI96pvs8TAJit5vo7PGx4N4TJ+yfsPIALGXIKKPWQ4wF5zUc0S89+AbcKg==",
- "size": 25258299,
- "sha256": "0071826e45f0a4754a801b0453d95ee0be9b749803fb1f74770530ba2ac52f19",
+ "file": "videora-8.9.9.bin",
+ "sig": "rt834G3+JgbdVExHvwaU+GM2wjzbtXfQN0pUpcg2nljo3K4NxECKYNARr02hq3Kkdxkf+F0n9JruBOTat+ewYA==",
+ "size": 25263268,
+ "sha256": "471acd615c8e8b1d93a4ab45a41d0df0a7a1298d8c2477bebd31fd83cde20319",
  "full": false
 }
