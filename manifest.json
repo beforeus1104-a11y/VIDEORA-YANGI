@@ -1,14 +1,12 @@
 {
- "version": "8.9.9",
- "date": "2026-12-11",
+ "version": "8.9.10",
+ "date": "2026-12-12",
  "notes": [
-  "Matematik quiz va Farqlisini topingda eski telefon/WebView'da ham video yasaladi: WebCodecs yo'q bo'lsa real vaqtda WEBM yoziladi (ilgari ishlamasdi)",
-  "WebCodecs bor qurilmalarda avvalgidek tez MP4 — o'zgarishsiz",
-  "Boshqa funksiyalar 8.9.8 bilan bir xil"
+  "8.9.10: telefonda saqlash va 'Video qayerda?' oynasi, video sifati (bitreyt), detektiv quizda ovozni siljitish, personajni surish/kattalashtirish, Farqlisini toping realistik rasmlar"
  ],
- "file": "videora-8.9.9.bin",
- "sig": "rt834G3+JgbdVExHvwaU+GM2wjzbtXfQN0pUpcg2nljo3K4NxECKYNARr02hq3Kkdxkf+F0n9JruBOTat+ewYA==",
- "size": 25263268,
- "sha256": "471acd615c8e8b1d93a4ab45a41d0df0a7a1298d8c2477bebd31fd83cde20319",
+ "file": "videora-8.9.10.bin",
+ "sig": "BT/7yiPHhEIWxk6VyhZHpt+Lg58XjY74rSpWeKokBxJEzAE7KIVdFUtsv32FyQQc64yKE9Ni8JTCklqqKeTKMw==",
+ "size": 25288945,
+ "sha256": "c00c6e3e173c4a45d86891e5084079c0a87ca3c7e31200b86851331dcc2ee650",
  "full": false
 }
