@@ -1,0 +1,128 @@
+# Builds a signed Videora Android APK from the live web version on gh-pages.
+#
+# How it works: the Android shell (uz.videora.app) is a small WebView wrapper
+# that opens assets/index.html. The workflow takes the shell from
+# yuklab-olish/ (BASE_APK), swaps in index.html from gh-pages, sets the
+# version, then zipaligns and signs it with the key stored in repo secrets.
+#
+# Secrets (Settings > Secrets and variables > Actions):
+#   ANDROID_KEYSTORE_B64      base64 of the .jks / .keystore file
+#   ANDROID_KEYSTORE_PASSWORD keystore password
+#   ANDROID_KEY_ALIAS         key alias (the original app used "VIDEORA")
+#   ANDROID_KEY_PASSWORD      key password (often same as keystore password)
+# The keystore is never committed; it only exists on the runner during signing.
+
+name: Android APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to build (empty = whatever is live on gh-pages)"
+        required: false
+      force:
+        description: "Rebuild even if a release for this version exists"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 h: builds only when gh-pages has a new version
+
+permissions:
+  contents: write
+
+env:
+  BASE_APK: yuklab-olish/Videora-7.3.1.apk
+
+concurrency:
+  group: android-apk
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/apk
+            ${{ env.BASE_APK }}
+          sparse-checkout-cone-mode: false
+
+      - name: Get index.html from gh-pages
+        id: web
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git show FETCH_HEAD:index.html > index.html
+          LIVE=$(head -c 400 index.html | grep -oP "var B='\K[0-9]+\.[0-9]+\.[0-9]+" | head -1)
+          WANT="${{ github.event.inputs.version }}"
+          if [ -n "$WANT" ] && [ "$WANT" != "$LIVE" ]; then
+            echo "::error::gh-pages has $LIVE, not $WANT"; exit 1
+          fi
+          echo "version=$LIVE" >> "$GITHUB_OUTPUT"
+          echo "Live web version: $LIVE"
+
+      - name: Skip if already released
+        id: skip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event.inputs.force }}" != "true" ] && gh release view "apk-${{ steps.web.outputs.version }}" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release apk-${{ steps.web.outputs.version }} exists, nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check signing secrets
+        if: steps.skip.outputs.skip != 'true'
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KSP: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          if [ -z "$KS" ] || [ -z "$KSP" ] || [ -z "$KA" ]; then
+            echo "::error::Signing secrets are missing (ANDROID_KEYSTORE_B64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS)."
+            exit 1
+          fi
+
+      - name: Repack
+        if: steps.skip.outputs.skip != 'true'
+        run: python3 -I tools/apk/repack.py "$BASE_APK" index.html "${{ steps.web.outputs.version }}" unsigned.apk
+
+      - name: Zipalign and sign
+        if: steps.skip.outputs.skip != 'true'
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KSP: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KP: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          KSF="$RUNNER_TEMP/release.keystore"
+          echo "$KS" | base64 -d > "$KSF"
+          OUT="Videora-${{ steps.web.outputs.version }}.apk"
+          KPV=KSP; [ -n "$KP" ] && KPV=KP
+          "$BT/zipalign" -f 4 unsigned.apk aligned.apk
+          "$BT/apksigner" sign --ks "$KSF" --ks-key-alias "$KA" \
+            --ks-pass env:KSP --key-pass "env:$KPV" \
+            --v1-signing-enabled true --v2-signing-enabled true \
+            --out "$OUT" aligned.apk
+          rm -f "$KSF"
+          "$BT/apksigner" verify --print-certs "$OUT"
+          echo "APK=$OUT" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        if: steps.skip.outputs.skip != 'true'
+        with:
+          name: ${{ env.APK }}
+          path: ${{ env.APK }}
+          retention-days: 30
+
+      - name: Publish GitHub release
+        if: steps.skip.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.web.outputs.version }}
+        run: |
+          gh release delete "apk-$V" -R "$GITHUB_REPOSITORY" -y --cleanup-tag 2>/dev/null || true
+          gh release create "apk-$V" "$APK" -R "$GITHUB_REPOSITORY" \
+            --title "Videora $V (Android)" \
+            --notes "Signed Android APK, web version $V from gh-pages. Built by the Android APK workflow."
