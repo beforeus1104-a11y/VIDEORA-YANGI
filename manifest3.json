@@ -1,13 +1,13 @@
 {
- "version": "8.9.10",
- "date": "2026-12-12",
+ "version": "8.9.11",
+ "date": "2026-12-14",
  "notes": [
-  "8.9.10: telefonda saqlash va 'Video qayerda?' oynasi, video sifati (bitreyt), detektiv quizda ovozni siljitish, personajni surish/kattalashtirish, Farqlisini toping realistik rasmlar"
+  "8.9.11: Futbolchini top, Hayvonni top, Bayroqni top, Davlatni top bo'limlariga ham ChatGPT uchun prompt / mintaqa / javobni joylash tugmalari qo'shildi (Mashina brendini topdagi kabi)"
  ],
- "file": "videora-8.9.10.bin",
- "sig": "BT/7yiPHhEIWxk6VyhZHpt+Lg58XjY74rSpWeKokBxJEzAE7KIVdFUtsv32FyQQc64yKE9Ni8JTCklqqKeTKMw==",
- "size": 25288945,
- "sha256": "c00c6e3e173c4a45d86891e5084079c0a87ca3c7e31200b86851331dcc2ee650",
+ "file": "videora-8.9.11.bin",
+ "sig": "ZKwXIzzdAohUfGE7DTmJYL5hhHPAbadd+H9PdLE3z+CD/0madQNf0oJu1TaCe5JDxuGB2Qu/tx7wy4DeSP3mMQ==",
+ "size": 25298738,
+ "sha256": "d02c6f39ca73692540a3f7d5b02dec45548cb98d39974257a2ec4469e2c88572",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
