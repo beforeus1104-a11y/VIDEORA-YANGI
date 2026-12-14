@@ -1,13 +1,13 @@
 {
- "version": "8.9.11",
+ "version": "8.9.12",
  "date": "2026-12-14",
  "notes": [
-  "8.9.11: Futbolchini top, Hayvonni top, Bayroqni top, Davlatni top bo'limlariga ham ChatGPT uchun prompt / mintaqa / javobni joylash tugmalari qo'shildi (Mashina brendini topdagi kabi)"
+  "8.9.12: Futbolchini top va Hayvonni top bo'limlariga Rasm kutubxonasi qo'shildi — yuklangan rasm saqlanadi, keyingi loyihada nom/hayvon mos kelgan savolga o'zi qo'yiladi"
  ],
- "file": "videora-8.9.11.bin",
- "sig": "ZKwXIzzdAohUfGE7DTmJYL5hhHPAbadd+H9PdLE3z+CD/0madQNf0oJu1TaCe5JDxuGB2Qu/tx7wy4DeSP3mMQ==",
- "size": 25298738,
- "sha256": "d02c6f39ca73692540a3f7d5b02dec45548cb98d39974257a2ec4469e2c88572",
+ "file": "videora-8.9.12.bin",
+ "sig": "3NxyPf8cpntHJdCigJ2mNarSEAyGtovMKSyCeuIryFOfkv29ZLQvRSmPP6+v+R6VlC+cnoHEextZlZUCueZ6OQ==",
+ "size": 25303424,
+ "sha256": "3ac58f9ad9eda9f731609120db01d416a276999dc93f14b2baa00cfd9c3fcbec",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
