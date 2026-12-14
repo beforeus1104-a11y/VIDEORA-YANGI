@@ -1,13 +1,13 @@
 {
- "version": "8.9.13",
+ "version": "8.9.14",
  "date": "2026-12-14",
  "notes": [
-  "8.9.13: Matematika va Farqlisini toping — «Diktor matni» bo'limi endi faqat «Musiqa va ovoz» bosqichida chiqadi (1-bosqichda takrorlanmaydi)"
+  "8.9.14: ChatGPT javobini joylash har xil ko'rinishda + oldindan ko'rish; yangi bo'lim «O'z savollaringiz»; 9:16 kirish ekranida yozuv personaj ostida qolmaydi"
  ],
- "file": "videora-8.9.13.bin",
- "sig": "l+To3Mjp/d2iLfETq9iobSm9FiHbP6m5sCsAC3I2TTRc6T5vhqzUUgZG6Z/1mPVIQRmDYxvcqCueJ62INOPvpQ==",
- "size": 25303436,
- "sha256": "6388d701c95a913e714a8a2cb5606c73d539ef634760baee00c79850492b211b",
+ "file": "videora-8.9.14.bin",
+ "sig": "uI22gnBBEOnYhFnfA5ZFS17Q+iF5UcJ4N3vMr5WP9TZ0LY8pDopBr7D14vhQzFPiN3QL3oqTNCsKgcCnxNf3Sw==",
+ "size": 25327205,
+ "sha256": "e26f58dfdccd92b5660514531bc1fa5f1bf5ad691a863ebe8e93598e5f583644",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
