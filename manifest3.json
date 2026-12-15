@@ -1,13 +1,13 @@
 {
- "version": "8.9.15",
+ "version": "8.9.16",
  "date": "2026-12-15",
  "notes": [
-  "8.9.15: diktor matnini o'zingiz yoza olasiz (Rasmga qarab top, Matematika, Farqlisini toping, O'z savollaringiz)"
+  "8.9.16: iPhone'da «Videoni yasash» ishlamasligi tuzatildi; «Video formati» kartasi ko'rinadigan bo'ldi"
  ],
- "file": "videora-8.9.15.bin",
- "sig": "+vCgNMYOfG5RNN+tOgN40CZSZkeWLp2JDHF9sTjS6iDHhaXmJUqWR9ZA9dS0/s/XWSDX9Mg4E90XR3bYzHhO2Q==",
- "size": 25332933,
- "sha256": "9823f409f02b095219e667f1f51d4f6d02f4c1d5e70adee71215b9922084bcda",
+ "file": "videora-8.9.16.bin",
+ "sig": "ahWgI+C14xFdmUs1/HXzSDKvw6HjDUWj35XH+jMr/QnYb3ydQ35/dyT7pbxUpHLzwWkHYbij2FPc3/hAWfWz0Q==",
+ "size": 25337509,
+ "sha256": "37d29997fd0c192d4e1bf1b8cf97e427d627d95a49a2b76657372c487c23c599",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
