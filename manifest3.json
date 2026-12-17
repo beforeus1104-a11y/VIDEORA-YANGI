@@ -1,13 +1,13 @@
 {
- "version": "8.9.16",
- "date": "2026-12-15",
+ "version": "8.9.17",
+ "date": "2026-12-17",
  "notes": [
-  "8.9.16: iPhone'da «Videoni yasash» ishlamasligi tuzatildi; «Video formati» kartasi ko'rinadigan bo'ldi"
+  "8.9.17: videoni telefonda saqlash tuzatildi — barcha bo'limlar yagona yo'lda, iPhone tugmali zaxira, Android brauzerda to'g'ridan-to'g'ri yuklab olish, aniq xato sababi va diagnostika"
  ],
- "file": "videora-8.9.16.bin",
- "sig": "ahWgI+C14xFdmUs1/HXzSDKvw6HjDUWj35XH+jMr/QnYb3ydQ35/dyT7pbxUpHLzwWkHYbij2FPc3/hAWfWz0Q==",
- "size": 25337509,
- "sha256": "37d29997fd0c192d4e1bf1b8cf97e427d627d95a49a2b76657372c487c23c599",
+ "file": "videora-8.9.17.bin",
+ "sig": "HQ4WiYFL/KB9w3NbZLmpa6LxfEAsl+mNpNkBHoZk/ezEuKv/cmx5q024RLApIYuBoS3vKds/Khxu5RWG+IHWsA==",
+ "size": 25358510,
+ "sha256": "02b3e26c6e8afc233e892c5aee216509a0f413e1c7541e5895bbcb3c0c6d3915",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
