@@ -1,13 +1,13 @@
 {
- "version": "8.9.17",
- "date": "2026-12-17",
+ "version": "8.9.18",
+ "date": "2026-12-18",
  "notes": [
-  "8.9.17: videoni telefonda saqlash tuzatildi — barcha bo'limlar yagona yo'lda, iPhone tugmali zaxira, Android brauzerda to'g'ridan-to'g'ri yuklab olish, aniq xato sababi va diagnostika"
+  "8.9.18: «Videoni yasash» telefonda javobsiz qolishi tuzatildi — savol yo'qligi darhol aytiladi, personaj yuklanishi foizda va «Personajsiz yasash» tugmasi"
  ],
- "file": "videora-8.9.17.bin",
- "sig": "HQ4WiYFL/KB9w3NbZLmpa6LxfEAsl+mNpNkBHoZk/ezEuKv/cmx5q024RLApIYuBoS3vKds/Khxu5RWG+IHWsA==",
- "size": 25358510,
- "sha256": "02b3e26c6e8afc233e892c5aee216509a0f413e1c7541e5895bbcb3c0c6d3915",
+ "file": "videora-8.9.18.bin",
+ "sig": "6NFWqwjM/cddjk9EH0RqUAwPWycdoy8OR/PmK9VxdmnPr68PfqLiYhFhiV5DZaiszWP1vu92JFJE1MWDBJ39Sw==",
+ "size": 25363567,
+ "sha256": "602f9f2d2e7a90af7f76a326fd7b00cb17c879d7cfd7938576e3f68033611ac4",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
