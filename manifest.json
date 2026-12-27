@@ -1,13 +1,13 @@
 {
- "version": "8.9.21",
- "date": "2026-12-19",
+ "version": "8.9.24",
+ "date": "2026-12-27",
  "notes": [
-  "8.9.21: iPhone'da katta videoni saqlash — Standart 2,5 Mbit/s, xotira bo'shatish, «Fayllarga yuklab olish» tanlovi"
+  "8.9.24: 179 ta Yangi yil foni (8 quiz bo'limi), «Agar…» subtitr tuzatildi, Orqa fonlar intro/oxirgi ekranda qayta ishlaydi"
  ],
- "file": "videora-8.9.21.bin",
- "sig": "Imr/3wrDexonkV3NyjroJV+xTetinsMmKIG2BIq0GtTnL0qc9e6l7pOVDYtkvY/tmg3J3qiDjMDbvnH9srs19w==",
- "size": 25372746,
- "sha256": "6dc912fdddb7a331d811078f448d7cb909b8aca9f932f315b625829b7141cb67",
+ "file": "videora-8.9.24.bin",
+ "sig": "fUTm0QJqAxLO0KYDLoA9V4qvLi3DqouhCbtjQdXCIfdOtLDeIIWX+xBSHdnvjflmIN8mfzoNp5+8Ls/mtFZbqw==",
+ "size": 25450785,
+ "sha256": "f252b0c50d903ac9b8cef1b3be6e8154593811b3db2b3efa0d584963574b2891",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
