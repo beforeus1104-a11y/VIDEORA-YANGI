@@ -1,13 +1,13 @@
 {
- "version": "8.9.26",
+ "version": "8.9.27",
  "date": "2026-12-28",
  "notes": [
-  "8.9.26: Faqat yangi versiya (5.1 tanlovi yo'q), kirish oynalari qisqardi — to'g'ri Tarifga; «Davom etish» to'lov oynasini ochadi; yon panelda yangi yil archasi"
+  "8.9.27: To'lov oynasida ko'rsatma — «Quyidagi kartaga to'lov qiling va chekini adminga yuboring»"
  ],
- "file": "videora-8.9.26.bin",
- "sig": "sPPqDV4sblmdVX7bbggZJC4iFml4b6kdfY/rEH15wj/qmoFcUeKWHZBj4vTMg5YeGJpqFRg4eVjqmvMMmLnpEA==",
- "size": 25691866,
- "sha256": "66d9a71fa111cb99c1c2667798367bacde11ebd19ad914b67f3cf4ea9aac725b",
+ "file": "videora-8.9.27.bin",
+ "sig": "hKmF+AzljYGoSj2q7H7S7diCJBVW2spFeZkrrmdM6idJ6RmxRTGHQGueYugT8+5621oSHB+DAeiHJID7KRLRzQ==",
+ "size": 25692661,
+ "sha256": "46efda665dac19ff8e010369d74d2bfe8f290e8fefb459fe3d8f07c8466151a5",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
