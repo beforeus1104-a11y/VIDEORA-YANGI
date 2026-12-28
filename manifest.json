@@ -1,13 +1,13 @@
 {
- "version": "8.9.25",
+ "version": "8.9.26",
  "date": "2026-12-28",
  "notes": [
-  "8.9.25: Yangi yil ochilish oynasi (sanoq + musiqa), qor va banner; 4 ta tarif (so'mda), kartaga to'lov oynasi, Call-markaz, Mijozlar natijalari"
+  "8.9.26: Faqat yangi versiya (5.1 tanlovi yo'q), kirish oynalari qisqardi — to'g'ri Tarifga; «Davom etish» to'lov oynasini ochadi; yon panelda yangi yil archasi"
  ],
- "file": "videora-8.9.25.bin",
- "sig": "mgpBkZ9JW7Zyq087m/6rHP55wt7QOEINzpR3/t8CeJ33Q2kYYCD6sNfbcyIfov6DSe16hIYgngZX+GIHuAy8Yw==",
- "size": 25683378,
- "sha256": "69efc5da7801e830d0c70d69ae2f4ab8241f170a945eb887fe52f3cb26d9121c",
+ "file": "videora-8.9.26.bin",
+ "sig": "sPPqDV4sblmdVX7bbggZJC4iFml4b6kdfY/rEH15wj/qmoFcUeKWHZBj4vTMg5YeGJpqFRg4eVjqmvMMmLnpEA==",
+ "size": 25691866,
+ "sha256": "66d9a71fa111cb99c1c2667798367bacde11ebd19ad914b67f3cf4ea9aac725b",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
