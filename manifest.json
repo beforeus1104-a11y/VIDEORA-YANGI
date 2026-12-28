@@ -1,13 +1,13 @@
 {
- "version": "8.9.32",
+ "version": "8.9.33",
  "date": "2026-12-29",
  "notes": [
-  "8.9.32: Monster «Rasmlar» — ichki AI oynalar: ChatGPT, Gemini, Google Flow, Pinterest (rasm kartalarga o'zi tushadi)"
+  "8.9.33: Monster 1-qadam — ChatGPT, Gemini, DeepSeek dastur yarmida (yangi kompyuter qobig'i 2.9.0 bilan), ro'yxat o'zi tushadi"
  ],
- "file": "videora-8.9.32.bin",
- "sig": "bkkwq0DUkzssjeCGUm5bQWZgUI1yHaYWwcGGgrt6i7ORm6ed4z0NhJ+7Cr0WWUMlLpGbrRnkNS4/20h0HGnOYA==",
- "size": 26233560,
- "sha256": "a0bd37be6f992436f66228127fc115b0f6e6a5820c3198722f63cd97b3d93180",
+ "file": "videora-8.9.33.bin",
+ "sig": "3FFSCSCfXAYuhSpHKqHxQlrAus9o2hXQ7UEZvfmU/e1pOyO9EnJC5snnZYMSdG1w6bionbw67CSHwDCJWVfq8A==",
+ "size": 26266133,
+ "sha256": "679849f6bdba9aefc914d2b17f070933370c7af943727319fabb3171619b5d55",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
