@@ -1,13 +1,13 @@
 {
- "version": "8.9.27",
+ "version": "8.9.28",
  "date": "2026-12-28",
  "notes": [
-  "8.9.27: To'lov oynasida ko'rsatma — «Quyidagi kartaga to'lov qiling va chekini adminga yuboring»"
+  "8.9.28: Archa tugma bosilganda o'chib-yonmaydi; Comparison — 3 karta bir qatorda, Oxirgi loyihalar turlar bo'yicha guruhlangan, bir xil nomlar (2), (3) bilan"
  ],
- "file": "videora-8.9.27.bin",
- "sig": "hKmF+AzljYGoSj2q7H7S7diCJBVW2spFeZkrrmdM6idJ6RmxRTGHQGueYugT8+5621oSHB+DAeiHJID7KRLRzQ==",
- "size": 25692661,
- "sha256": "46efda665dac19ff8e010369d74d2bfe8f290e8fefb459fe3d8f07c8466151a5",
+ "file": "videora-8.9.28.bin",
+ "sig": "nuV4HwyBQTWfH827h3AgmXgn0I+EeQNxbzdroSzGtTT+Xr1KFSjzhvVD3KOfvHNWSOu71Ir2spETdIHH7H3Uog==",
+ "size": 25697003,
+ "sha256": "3483b95f5fe21ed1a62016a7db7367ca48c4ba66b388f8c84e2ec61e374e1164",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
