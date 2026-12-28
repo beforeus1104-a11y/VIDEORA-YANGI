@@ -1,13 +1,13 @@
 {
- "version": "8.9.33",
+ "version": "8.9.35",
  "date": "2026-12-29",
  "notes": [
-  "8.9.33: Monster 1-qadam — ChatGPT, Gemini, DeepSeek dastur yarmida (yangi kompyuter qobig'i 2.9.0 bilan), ro'yxat o'zi tushadi"
+  "8.9.35: Yangi yo'nalishlar (Evolyutsiya, Noto'g'ri boshlar, Size Shorts) endi Videora ichida ochiladi; Mashina brendi bo'limida sahifa sakrashi tuzatildi"
  ],
- "file": "videora-8.9.33.bin",
- "sig": "3FFSCSCfXAYuhSpHKqHxQlrAus9o2hXQ7UEZvfmU/e1pOyO9EnJC5snnZYMSdG1w6bionbw67CSHwDCJWVfq8A==",
- "size": 26266133,
- "sha256": "679849f6bdba9aefc914d2b17f070933370c7af943727319fabb3171619b5d55",
+ "file": "videora-8.9.35.bin",
+ "sig": "CekDgY9j3MYfLNe9UlzeqXDSZqnmkxIAnEEQA6km49XndSyKIeutwMYEuRdKcr06mutbNk5mY0mESB/0kJruzA==",
+ "size": 26270295,
+ "sha256": "86705fc15a72ebbe082075a4cd57a5f1eef572f9e3b225c5b7c12a64f4084a3a",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
