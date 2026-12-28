@@ -1,13 +1,13 @@
 {
- "version": "8.9.30",
+ "version": "8.9.31",
  "date": "2026-12-29",
  "notes": [
-  "8.9.30: Yangi yo'nalishlar — Evolyutsiya, Tiles Hop VS, Noto'g'ri boshlar, Size Shorts (Videora Pro paketi, internet kerak)"
+  "8.9.31: «Tiles Hop VS» kartasi olib tashlandi; Evolyutsiya, Noto'g'ri boshlar, Size Shorts kartalariga yangi muqovalar"
  ],
- "file": "videora-8.9.30.bin",
- "sig": "x+22jHn+mbIEJqLuZ8r936h/GcIR66qOcEc+2UIWIN/8QX29Vv/s23LySntWpeJZslq4Y4CTI83eFVHlteOdIw==",
- "size": 25935112,
- "sha256": "cbe67a47c6a19ba1fa5e31bb2a7400fe0ad365d5f7d44364b1008ec4d325ec2e",
+ "file": "videora-8.9.31.bin",
+ "sig": "4zRMe9wYkZtv4OECnrPtZczS93rDAZ4B2NCTpa8bbbV7OVgBvFhIOMIcFrgSD55OFx21IlcUOwF7jXvTcuyrSg==",
+ "size": 26213930,
+ "sha256": "6fcf59fe192904ee9ca053ea56b64502193ad3699e6b7a6c10dd59d5b8ac7ebf",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
