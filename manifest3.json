@@ -1,13 +1,13 @@
 {
- "version": "8.9.29",
- "date": "2026-12-28",
+ "version": "8.9.30",
+ "date": "2026-12-29",
  "notes": [
-  "8.9.29: Yon paneldagi archa tugma bosilganda yo'qolib-paydo bo'lmaydi (menyudagi «tez orada» bandlari darhol yashirin)"
+  "8.9.30: Yangi yo'nalishlar — Evolyutsiya, Tiles Hop VS, Noto'g'ri boshlar, Size Shorts (Videora Pro paketi, internet kerak)"
  ],
- "file": "videora-8.9.29.bin",
- "sig": "Q7UfYMOajpdP9FlEc5nsonNjGt2R1yAsY2aSQrI/hsuEw/DGrIwCoG8o7BMbMz4M6VtRN/w5mp5iI68XUmFzsA==",
- "size": 25697608,
- "sha256": "190e1c97439a90a6dcbef3594fa22ad0a538aa1d0efe43de269a6764d8bd83c7",
+ "file": "videora-8.9.30.bin",
+ "sig": "x+22jHn+mbIEJqLuZ8r936h/GcIR66qOcEc+2UIWIN/8QX29Vv/s23LySntWpeJZslq4Y4CTI83eFVHlteOdIw==",
+ "size": 25935112,
+ "sha256": "cbe67a47c6a19ba1fa5e31bb2a7400fe0ad365d5f7d44364b1008ec4d325ec2e",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
