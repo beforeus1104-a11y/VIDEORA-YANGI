@@ -2,7 +2,7 @@
 <html lang="uz">
 <head>
 <meta charset="utf-8">
-<script>(function(){var B='8.9.25';
+<script>(function(){var B='8.9.26';
 function cmp(a,b){a=String(a).split('.').map(Number);b=String(b).split('.').map(Number);for(var i=0;i<Math.max(a.length,b.length);i++){var x=a[i]||0,y=b[i]||0;if(x!==y)return x>y?1:-1;}return 0;}
 window.VD_BUILD=B;window.vdVerCmp=cmp;
 /* an installed update is opened only after its signature and contents are checked */
@@ -30,7 +30,7 @@ document.write('<plaintext hidden>');
   function get(){try{var v=ss&&ss.getItem(K);if(v&&v.split('|')[0]===V)return v.split('|')[1];}catch(e){}return '';}
   function set(m){try{ss&&ss.setItem(K,V+'|'+m);}catch(e){}}
   var h=String(location.hash||''),pre=/ui=old/.test(h)?'old':/ui=new/.test(h)?'new':'';if(pre)set(pre);
-  var m=get();window.VR_OLD=m==='old';window.vrUiSet=function(x,reload){set(x);if(reload)location.reload();};
+  /* 8.9.26: faqat yangi versiya — 5.1 tanlovi olib tashlandi */set('new');var m='new';window.VR_OLD=false;window.vrUiSet=function(x,reload){set(x);if(reload)location.reload();};
   if(m||window.VR_UI_SKIP)return;
   var css='.vr-ask{position:fixed;inset:0;z-index:2147483600;background:radial-gradient(900px 520px at 80% -10%,rgba(143,115,255,.25),transparent 60%),#0A0E26;color:#EEF3FF;display:flex;align-items:center;justify-content:center;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:calc(20px + env(safe-area-inset-bottom,0px));overflow-y:auto;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}'+
     '.vr-ask-in{width:100%;max-width:460px}.vr-ask h1{margin:0 0 6px;font-size:26px;letter-spacing:.5px}.vr-ask h1 span{color:#5EEAD4}.vr-ask p.s{margin:0 0 20px;color:#AEB7DA;font-size:15px;line-height:1.45}'+
@@ -2285,7 +2285,7 @@ html.fq-fs-on .gpt-btn,html.vr-pfs-on .gpt-btn,html.fq-fs-on .gpt-note,html.vr-p
 
 <div class="hub" id="hub" role="dialog" aria-modal="true" aria-labelledby="hubTitle">
   <div class="hub-in">
-    <div class="hub-top"><h1>VIDE<span>ORA</span></h1><button type="button" class="hub-open" data-vdu>🔄 Yangilanishlar</button><span class="badge">Quiz video studiyasi · v8.9.25</span></div>
+    <div class="hub-top"><h1>VIDE<span>ORA</span></h1><button type="button" class="hub-open" data-vdu>🔄 Yangilanishlar</button><span class="badge">Quiz video studiyasi · v8.9.26</span></div>
     <div id="hubMain">
       <h2 id="hubTitle">Bo'limni tanlang</h2>
       <p class="hub-sub">Har bir bo'limning o'z sozlamalari bor. Bo'limlar orasida istalgan payt yuqoridagi "Bo'limlar" tugmasi bilan o'tasiz.</p>
@@ -3086,7 +3086,7 @@ html.fq-fs-on .gpt-btn,html.vr-pfs-on .gpt-btn,html.fq-fs-on .gpt-note,html.vr-p
 </div></div>
 <div class="gate" id="gate" hidden role="dialog" aria-modal="true" aria-labelledby="gTitle">
   <div class="gate-in">
-    <div class="gate-top"><div class="brand"><button type="button" class="admin-btn" id="adminBtn2" aria-label="Admin bilan Telegramda bog'lanish"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.8.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 12.8 1.8 11.3c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Admin</button><h1>VIDE<span>ORA</span></h1><span class="badge">Quiz video studiyasi · v8.9.25</span></div><button class="btn" type="button" id="gClose" hidden>Yopish</button></div>
+    <div class="gate-top"><div class="brand"><button type="button" class="admin-btn" id="adminBtn2" aria-label="Admin bilan Telegramda bog'lanish"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.8.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 12.8 1.8 11.3c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Admin</button><h1>VIDE<span>ORA</span></h1><span class="badge">Quiz video studiyasi · v8.9.26</span></div><button class="btn" type="button" id="gClose" hidden>Yopish</button></div>
     <div class="gate-grid">
       <section class="gate-demo" aria-label="Namuna video">
         <video id="gVideo" src="demo/videora-namuna.mp4" poster="demo/poster.jpg" controls playsinline loop preload="metadata"></video>
@@ -3133,7 +3133,7 @@ html.fq-fs-on .gpt-btn,html.vr-pfs-on .gpt-btn,html.fq-fs-on .gpt-note,html.vr-p
 </div>
 <div class="wrap">
   <header class="hero">
-    <div class="brand"><button type="button" class="admin-btn" id="adminBtn" aria-label="Admin bilan Telegramda bog'lanish"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.8.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 12.8 1.8 11.3c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Admin</button><h1>VIDE<span>ORA</span></h1><span class="badge">Quiz video studiyasi · v8.9.25</span><button type="button" class="lic" id="licBadge" hidden></button><button type="button" class="hub-open" id="hubOpen">☰ Bo'limlar</button><button type="button" class="hub-open" data-vdu>🔄 Yangilanishlar</button></div>
+    <div class="brand"><button type="button" class="admin-btn" id="adminBtn" aria-label="Admin bilan Telegramda bog'lanish"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.8.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 12.8 1.8 11.3c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Admin</button><h1>VIDE<span>ORA</span></h1><span class="badge">Quiz video studiyasi · v8.9.26</span><button type="button" class="lic" id="licBadge" hidden></button><button type="button" class="hub-open" id="hubOpen">☰ Bo'limlar</button><button type="button" class="hub-open" data-vdu>🔄 Yangilanishlar</button></div>
     <p class="tagline" id="tagline" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"></path></svg><span id="taglineText">Rasm, ovoz va matnni bering. Tayyor quiz videoni oling.</span></p>
     <ul class="feats" aria-label="Dasturda nimalar bor">
       <li><b>152</b> shrift</li><li><b>270</b> fon</li><li><b>118</b> personaj</li><li><b>117</b> musiqa</li><li><b>600</b> ovoz effekti</li><li><b>41</b> o'tish</li><li><b>101</b> huk</li><li><b>154</b> jonli personaj</li>
@@ -34176,6 +34176,90 @@ var _vrRender925x=vrRender;vrRender=function(){var r=_vrRender925x.apply(this,ar
 /* banner × also stops the music */
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-xmx]'))xsPause();},true);
 try{if(xmOn())xsShow();}catch(e){}
+
+/* ===== 8.9.26 · Bitta versiya, qisqa kirish yo'li, yon panelda archa =====
+   1) To'lov oynasi (pay4) kalitsiz ham ochiladi — 8.9.25 da «Davom etish» kalit oynasiga o'tib ketardi
+      (vrGo() kalitsiz faqat VR_ONB ro'yxatidagi oynalarga ruxsat beradi, 'pay4' unda yo'q edi).
+   2) Stickman'li salomlashish oynasi (splash) va «Kalit orqali ro'yxatdan o'tish / Mavjud hisobga kirish» (method)
+      oynasi olib tashlandi: kaliti yo'q foydalanuvchi to'g'ridan-to'g'ri «Tarif» oynasiga tushadi.
+      Kaliti borlar uchun Tarif oynasida «Kalitim bor» tugmasi.
+   3) Yon panelda (kompyuter ko'rinishi) «Tillar» tugmasi ostidagi bo'sh joyda — yonib turgan bezatilgan archa va sovg'alar.
+   («Qaysi versiyaga kirasiz?» oynasi esa sahifa boshidagi skriptda o'chirilgan — build26.py.) ===== */
+VR_ONB.pay4=1;
+
+/* --- 2) splash va method oynalari o'rniga Tarif --- */
+var _vrGo926=vrGo;
+vrGo=function(v){if(v==='splash'||v==='method'){var a=[].slice.call(arguments);a[0]='plans';return _vrGo926.apply(this,a);}return _vrGo926.apply(this,arguments);};
+var _plans926=VR_V.plans;
+VR_V.plans=function(){var h=_plans926.apply(this,arguments);
+  if(!VR.renew){h=h.replace(/<button[^>]*data-a="go:method"[^>]*>[\s\S]*?<\/button>/,'<div class="vr-logo sm pc-lg">'+vrLogo()+'</div>');}
+  var k=h.indexOf('data-pcgo="1"');if(k>0){var e=h.indexOf('</button>',k)+9;
+    h=h.slice(0,e)+'<button type="button" class="pc-b sec pc-have" data-pckey="1">'+vrI('key')+' Kalitim bor</button>'+h.slice(e);}
+  /* eski kod Tarif oynasida #vrPlanErr ni kutadi; u bo'lmasa vrRender xato berib to'xtardi */
+  if(h.indexOf('id="vrPlanErr"')<0){var z=h.lastIndexOf('</div>');h=h.slice(0,z)+'<p id="vrPlanErr" hidden></p>'+h.slice(z);}
+  return h;};
+(function(){var s=document.createElement('style');s.textContent=
+  '#vr .pc-lg{margin:0 0 14px}'+
+  '#vr .pc-have{width:100%;margin-top:10px;justify-content:center}'+
+  /* --- 3) archa --- */
+  '#vr .xt-box{flex:1 1 auto;min-height:0;display:flex;align-items:flex-end;justify-content:center;pointer-events:none;overflow:hidden}'+
+  '#vr .xt-box svg{width:100%;max-width:230px;height:100%;max-height:330px;min-height:0;display:block}'+
+  '#vr .xt-b{animation:xtTw 2.4s ease-in-out infinite}'+
+  '#vr .xt-s{animation:xtStar 3s ease-in-out infinite;transform-origin:120px 30px;transform-box:view-box}'+
+  '@keyframes xtTw{0%,100%{opacity:1}50%{opacity:.25}}'+
+  '@keyframes xtStar{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}'+
+  '@media (prefers-reduced-motion:reduce){#vr .xt-b,#vr .xt-s{animation:none}}'+
+  '@media (max-width:900px){#vr .xt-box{display:none!important}}'+
+  '@media (max-height:620px){#vr .xt-box{display:none!important}}';
+  document.head.appendChild(s);})();
+
+function xtSvg(){
+  /* bir xil tasodif: archa har ochilganda bir xil ko'rinadi */
+  var sd=7;function R(){sd=(sd*16807)%2147483647;return (sd-1)/2147483646;}
+  var tiers=[[120,38,52,108],[120,80,72,158],[120,124,92,212],[120,170,108,262]];
+  var g='<defs>'+
+    '<linearGradient id="xtG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2FA35C"/><stop offset=".55" stop-color="#17713D"/><stop offset="1" stop-color="#0B4526"/></linearGradient>'+
+    '<linearGradient id="xtG2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset=".45" stop-color="#ffffff" stop-opacity="0"/></linearGradient>'+
+    '<radialGradient id="xtGl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE38A" stop-opacity=".9"/><stop offset="1" stop-color="#FFE38A" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="xtAura" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#FFD36B" stop-opacity=".18"/><stop offset="1" stop-color="#FFD36B" stop-opacity="0"/></radialGradient>'+
+    '<filter id="xtBl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="2.2"/></filter>'+
+    '</defs>';
+  g+='<ellipse cx="120" cy="175" rx="118" ry="150" fill="url(#xtAura)"/>';
+  g+='<ellipse cx="120" cy="300" rx="112" ry="12" fill="#E8EEFF" opacity=".16"/>';
+  g+='<rect x="110" y="256" width="20" height="30" rx="3" fill="#6B3E1F"/><rect x="110" y="256" width="7" height="30" fill="#8A5329"/>';
+  /* qavatlar: pastki qirrasi to'lqinsimon */
+  for(var i=tiers.length-1;i>=0;i--){var t=tiers[i],cx=t[0],top=t[1],hw=t[2],bot=t[3],n=5+i,d='M'+cx+' '+top+' L'+(cx+hw)+' '+bot;
+    for(var k=n;k>0;k--){var x1=cx-hw+2*hw*(k-1)/n,xm=x1+hw/n;d+=' Q'+xm.toFixed(1)+' '+(bot+9)+' '+x1.toFixed(1)+' '+bot;}
+    d+=' Z';g+='<path d="'+d+'" fill="url(#xtG)" stroke="#0A3A20" stroke-width="1"/><path d="'+d+'" fill="url(#xtG2)"/>';}
+  /* tilla gulchambar (girlyanda) */
+  var gar=[[84,96,160,82],[70,142,174,126],[56,188,188,170],[44,236,200,216]];
+  gar.forEach(function(a){g+='<path d="M'+a[0]+' '+a[1]+' Q120 '+(Math.max(a[1],a[3])+16)+' '+a[2]+' '+a[3]+'" fill="none" stroke="#F5C451" stroke-width="2.2" stroke-dasharray="1 4.5" stroke-linecap="round" opacity=".95"/>';});
+  /* sharlar */
+  var balls=[[100,120,'#E5484D'],[146,112,'#3B82F6'],[90,168,'#F5C451'],[150,160,'#E5484D'],[118,150,'#A855F7'],[76,214,'#3B82F6'],[122,200,'#F5C451'],[166,206,'#A855F7'],[100,246,'#E5484D'],[150,248,'#F5C451'],[124,92,'#F5C451']];
+  balls.forEach(function(b){g+='<line x1="'+b[0]+'" y1="'+(b[1]-9)+'" x2="'+b[0]+'" y2="'+(b[1]-5)+'" stroke="#D9B45A" stroke-width="1"/>'+
+    '<circle cx="'+b[0]+'" cy="'+b[1]+'" r="5.6" fill="'+b[2]+'"/><circle cx="'+(b[0]-1.8)+'" cy="'+(b[1]-1.8)+'" r="1.8" fill="#fff" opacity=".7"/>';});
+  /* yonib-o'chib turuvchi chiroqlar */
+  var cols=['#FF5A5F','#FFD166','#5EEAD4','#7C9CFF','#FF8AD8','#FFFFFF'],L='';
+  tiers.forEach(function(t,ti){var cnt=6+ti*2;for(var k=0;k<cnt;k++){var fy=.25+R()*.7,y=t[1]+(t[3]-t[1])*fy,w=t[2]*fy*.82,x=t[0]-w+2*w*R(),c=cols[(k+ti)%cols.length],dl=(R()*2.4).toFixed(2);
+    L+='<g class="xt-b" style="animation-delay:-'+dl+'s"><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="5.5" fill="'+c+'" filter="url(#xtBl)"/><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="2.6" fill="'+c+'"/></g>';}});
+  g+=L;
+  /* yulduz */
+  var st='';for(var j=0;j<10;j++){var r=j%2?7.5:17,an=-Math.PI/2+j*Math.PI/5;st+=(j?'L':'M')+(120+r*Math.cos(an)).toFixed(1)+' '+(31+r*Math.sin(an)).toFixed(1);}
+  g+='<g class="xt-s"><circle cx="120" cy="31" r="26" fill="url(#xtGl)"/><path d="'+st+'Z" fill="#FFD54A" stroke="#FFF3B0" stroke-width="1.2" stroke-linejoin="round"/></g>';
+  /* sovg'alar */
+  function gift(x,y,w,h,c,c2,rb){return '<g><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2.5" fill="'+c+'"/><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2.5" fill="'+c2+'" opacity=".25" transform="translate('+(w*.62)+' 0) scale(.38 1)" transform-origin="'+x+' '+y+'"/>'+
+    '<rect x="'+(x-2)+'" y="'+y+'" width="'+(w+4)+'" height="'+Math.max(6,h*.2)+'" rx="2" fill="'+c+'"/><rect x="'+(x-2)+'" y="'+y+'" width="'+(w+4)+'" height="'+Math.max(6,h*.2)+'" rx="2" fill="#000" opacity=".12"/>'+
+    '<rect x="'+(x+w/2-3)+'" y="'+y+'" width="6" height="'+h+'" fill="'+rb+'"/>'+
+    '<path d="M'+(x+w/2)+' '+y+' C'+(x+w/2-14)+' '+(y-14)+' '+(x+w/2-16)+' '+(y+2)+' '+(x+w/2)+' '+y+' C'+(x+w/2+14)+' '+(y-14)+' '+(x+w/2+16)+' '+(y+2)+' '+(x+w/2)+' '+y+'Z" fill="'+rb+'" stroke="'+rb+'" stroke-width="2" stroke-linejoin="round"/></g>';}
+  g+=gift(36,262,40,34,'#E5484D','#fff','#F5C451')+gift(160,256,46,40,'#7C3AED','#fff','#FFFFFF')+gift(80,276,30,22,'#14B8A6','#fff','#E5484D')+gift(132,278,34,20,'#F5C451','#fff','#E5484D');
+  return '<svg viewBox="0 0 240 312" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">'+g+'</svg>';}
+var XT_SVG='';
+function xtPut(){try{if(Date.now()>XM.until)return;var r=document.getElementById('vr');if(!r||r.hidden)return;
+  r.querySelectorAll('.vr-side').forEach(function(sd){if(sd.querySelector('.xt-box'))return;var mini=sd.querySelector('.vr-mini');if(!mini)return;
+    var b=document.createElement('div');b.className='xt-box';b.innerHTML=XT_SVG||(XT_SVG=xtSvg());sd.insertBefore(b,mini);});}catch(e){}}
+var _vrRender926=vrRender;vrRender=function(){var r=_vrRender926.apply(this,arguments);xtPut();return r;};
+/* til almashganda yoki boshqa patchlar panelni qayta chizganda ham */
+try{new MutationObserver(function(){if(document.querySelector('#vr .vr-side')&&!document.querySelector('#vr .vr-side .xt-box'))xtPut();}).observe(document.getElementById('vr')||document.body,{childList:true,subtree:true});}catch(e){}
 
 })();
 </script>
