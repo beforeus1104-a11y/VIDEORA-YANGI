@@ -1,13 +1,13 @@
 {
- "version": "8.9.31",
+ "version": "8.9.32",
  "date": "2026-12-29",
  "notes": [
-  "8.9.31: «Tiles Hop VS» kartasi olib tashlandi; Evolyutsiya, Noto'g'ri boshlar, Size Shorts kartalariga yangi muqovalar"
+  "8.9.32: Monster «Rasmlar» — ichki AI oynalar: ChatGPT, Gemini, Google Flow, Pinterest (rasm kartalarga o'zi tushadi)"
  ],
- "file": "videora-8.9.31.bin",
- "sig": "4zRMe9wYkZtv4OECnrPtZczS93rDAZ4B2NCTpa8bbbV7OVgBvFhIOMIcFrgSD55OFx21IlcUOwF7jXvTcuyrSg==",
- "size": 26213930,
- "sha256": "6fcf59fe192904ee9ca053ea56b64502193ad3699e6b7a6c10dd59d5b8ac7ebf",
+ "file": "videora-8.9.32.bin",
+ "sig": "bkkwq0DUkzssjeCGUm5bQWZgUI1yHaYWwcGGgrt6i7ORm6ed4z0NhJ+7Cr0WWUMlLpGbrRnkNS4/20h0HGnOYA==",
+ "size": 26233560,
+ "sha256": "a0bd37be6f992436f66228127fc115b0f6e6a5820c3198722f63cd97b3d93180",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
