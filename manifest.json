@@ -1,13 +1,13 @@
 {
- "version": "8.9.28",
+ "version": "8.9.29",
  "date": "2026-12-28",
  "notes": [
-  "8.9.28: Archa tugma bosilganda o'chib-yonmaydi; Comparison — 3 karta bir qatorda, Oxirgi loyihalar turlar bo'yicha guruhlangan, bir xil nomlar (2), (3) bilan"
+  "8.9.29: Yon paneldagi archa tugma bosilganda yo'qolib-paydo bo'lmaydi (menyudagi «tez orada» bandlari darhol yashirin)"
  ],
- "file": "videora-8.9.28.bin",
- "sig": "nuV4HwyBQTWfH827h3AgmXgn0I+EeQNxbzdroSzGtTT+Xr1KFSjzhvVD3KOfvHNWSOu71Ir2spETdIHH7H3Uog==",
- "size": 25697003,
- "sha256": "3483b95f5fe21ed1a62016a7db7367ca48c4ba66b388f8c84e2ec61e374e1164",
+ "file": "videora-8.9.29.bin",
+ "sig": "Q7UfYMOajpdP9FlEc5nsonNjGt2R1yAsY2aSQrI/hsuEw/DGrIwCoG8o7BMbMz4M6VtRN/w5mp5iI68XUmFzsA==",
+ "size": 25697608,
+ "sha256": "190e1c97439a90a6dcbef3594fa22ad0a538aa1d0efe43de269a6764d8bd83c7",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
