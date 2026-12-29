@@ -1,13 +1,13 @@
 {
- "version": "8.9.39",
+ "version": "8.9.40",
  "date": "2026-12-29",
  "notes": [
-  "8.9.39: Google AI Studio ovozi rasmiy API orqali (dastur ichida Google'ga kirish shart emas); Google kirish sahifasi chiqsa — sayt oddiy brauzerda, yuklab olingan ovoz o'zi tushadi (kompyuter 2.9.3)"
+  "Flow, Google AI Studio, Gemini, DeepSeek, ElevenLabs — Chrome ilova oynasida o'ng yarmida (kompyuter 2.9.4)"
  ],
- "file": "videora-8.9.39.bin",
- "sig": "yPi2t8J3+X6CZTtt7BY4OOAlsxF0enpty2UonYldHVg1GWyZAwCOkio1I+vnBjJhKWWSl2ArxwDngjG7ZAxj0w==",
- "size": 26349457,
- "sha256": "21c087fedc9df929884a2c6059382a98c0a98cc919e729b585b5b3359b823232",
+ "file": "videora-8.9.40.bin",
+ "sig": "NTjihKrwj/SLjXYgNfv17rzIkKuaQMnC68WWIimZ6UlSpin1fXa749FFUFPxt8BLUlHLJ7jkd26JLUr56+Ru8Q==",
+ "size": 26356108,
+ "sha256": "c0415e74c234805954988658e1fa7389f8b2f9ba47da435e5823a63a0f7e1d59",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
