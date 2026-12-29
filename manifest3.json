@@ -1,13 +1,13 @@
 {
- "version": "8.9.42",
+ "version": "8.9.43",
  "date": "2026-12-29",
  "notes": [
-  "Rasmga qarab top: mashina rasmi ramkani to'liq to'ldiradi — rasm chetidagi oq/qora hoshiya kesiladi"
+  "Mashina: rasm ramkada butun ko'rinadi, «?» logoga o'zi qo'yiladi; AI: savollar soni tanlanadi, takrorlar olib tashlanadi; rasm qidiruvi — oldidan, HD"
  ],
- "file": "videora-8.9.42.bin",
- "sig": "JqpkZ/2p76p/hn71Ez5CAh/QUb/s2lhPa5MdSy2u9obIbLCKkIxCMfa3NkEmCp/RvK4UWkvgih4TLjq0r42NFg==",
- "size": 26361133,
- "sha256": "75a0538fb23678e272604d807d7f31e9d40e13b2d1bf0cf249c48770253dbcb0",
+ "file": "videora-8.9.43.bin",
+ "sig": "7pPVMDVOO2fXenfnKC3sZepLp36NTnFWJ+WOeqadIK2wRCFEYYbDVvdg1DfCYNFvuefznlVND3IhTGOndCM84g==",
+ "size": 26376687,
+ "sha256": "e47d0fb007f5bf768714d68ef1fc144fa26b58698d67a84654d987b213cf430b",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
