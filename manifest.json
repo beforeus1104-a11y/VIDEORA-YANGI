@@ -1,13 +1,13 @@
 {
- "version": "8.9.43",
+ "version": "8.9.44",
  "date": "2026-12-29",
  "notes": [
-  "Mashina: rasm ramkada butun ko'rinadi, «?» logoga o'zi qo'yiladi; AI: savollar soni tanlanadi, takrorlar olib tashlanadi; rasm qidiruvi — oldidan, HD"
+  "Studio ko'rish oynasi har doim 16:9 (qora yo'llarsiz, siqilmaydi); intro ovozi tugagach darhol 1-savol"
  ],
- "file": "videora-8.9.43.bin",
- "sig": "7pPVMDVOO2fXenfnKC3sZepLp36NTnFWJ+WOeqadIK2wRCFEYYbDVvdg1DfCYNFvuefznlVND3IhTGOndCM84g==",
- "size": 26376687,
- "sha256": "e47d0fb007f5bf768714d68ef1fc144fa26b58698d67a84654d987b213cf430b",
+ "file": "videora-8.9.44.bin",
+ "sig": "hx+cf7qUVkqbqCyBfXgyyGWJz3eTj1k/O15hs4yLmH5ND56Tv3FpvhXu2t8NbF8eqAJ9hDg8EDNdO5xm/aD0UA==",
+ "size": 26379481,
+ "sha256": "8094c00a9f15d9c29975ae4eb6248a4598dad78f750ca47e754cd68bd7467486",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
