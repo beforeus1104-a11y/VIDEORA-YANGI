@@ -1,13 +1,13 @@
 {
- "version": "8.9.41",
+ "version": "8.9.42",
  "date": "2026-12-29",
  "notes": [
-  "Rasmga qarab top: rasm qidiruvi ro'yxatdan o'tishsiz — birinchi Google rasmlar, keyin Yandex, Pinterest"
+  "Rasmga qarab top: mashina rasmi ramkani to'liq to'ldiradi — rasm chetidagi oq/qora hoshiya kesiladi"
  ],
- "file": "videora-8.9.41.bin",
- "sig": "CU7Y7G0ZODnyVBQovojMEcJ2stDdA9pHdW+Kn8kv5KYHXuFURr4xC8CYv4/8mI29Ra/K5Utaid/UTGqqefZasg==",
- "size": 26358304,
- "sha256": "0be4d76ce406113816441681df8914a9dfe494fed55300867e50e4c251618320",
+ "file": "videora-8.9.42.bin",
+ "sig": "JqpkZ/2p76p/hn71Ez5CAh/QUb/s2lhPa5MdSy2u9obIbLCKkIxCMfa3NkEmCp/RvK4UWkvgih4TLjq0r42NFg==",
+ "size": 26361133,
+ "sha256": "75a0538fb23678e272604d807d7f31e9d40e13b2d1bf0cf249c48770253dbcb0",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
