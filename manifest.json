@@ -1,13 +1,13 @@
 {
- "version": "8.9.47",
+ "version": "8.9.48",
  "date": "2026-12-29",
  "notes": [
-  "Ovozdan top, Tugmani tanla, This or That: «O'lchamlar»; Tugmani tanla AI takrorsiz"
+  "Matematika, O'z savollaringiz, Farqlisini toping: «O'lchamlar»; O'z savollaringiz AI soni va takrorsiz"
  ],
- "file": "videora-8.9.47.bin",
- "sig": "U93TeEy8/7rps1jjs8aGCYPYqXtwpYlvRGpYRdmVBxpxUS9wya8PEUmjVkAsl/nXmTh0G/Bfm3fN3RjYckyTng==",
- "size": 26399501,
- "sha256": "cbe551fd1a9769d7783aad37ce217f33ea7320ebbdf8d03321041e0eabf14ebe",
+ "file": "videora-8.9.48.bin",
+ "sig": "hZM2qbXhdr8YLhFjEh/h9+xqp4IGVc+Mj0rrR2sX/XDL/hKy58ZEFfpkfxc+z3SMsp7fr0F92pb/cteSFrRHYw==",
+ "size": 26404201,
+ "sha256": "cc7648ceeb104fe83dc357b598ccd426c4eb7252192d0cf295b0f9d1daee5641",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
