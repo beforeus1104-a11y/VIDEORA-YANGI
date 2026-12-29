@@ -1,13 +1,13 @@
 {
- "version": "8.9.45",
+ "version": "8.9.46",
  "date": "2026-12-29",
  "notes": [
-  "Studio: «O'lchamlar» — rasm, javoblar, taymer, personaj kattaligi; yangi yo'nalishlar videosi Videora orqali saqlanadi (telefon ilovasida ham)"
+  "Detective va Funny Quiz: «O'lchamlar» (rasm, savol matni, taymer, personaj)"
  ],
- "file": "videora-8.9.45.bin",
- "sig": "OPsDoxo40WdpEtEDuOq7t2QXiQTNY8e3LYAOR06v4MiOcNnX2QxGm7CQlq3dFhqggIUn1X0/4cZrjsWrEIXVoQ==",
- "size": 26388014,
- "sha256": "e1b11aad0d87e38daa2f2e7fba779f93ea54bf1f8205c6aa5eca4941d961c3d8",
+ "file": "videora-8.9.46.bin",
+ "sig": "Z4Sfxoh68k4IhxGnsAGGJWU3z12M98i4ODrpnSMvkOjfOehbDTLho7NP9rD+jNJ4eP8YNUQnpoWLVgafO15ZGA==",
+ "size": 26392761,
+ "sha256": "6d7fe0d8e89ddab721be3555ad638e687ca2ab466029e6597dd297ab273988e2",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
