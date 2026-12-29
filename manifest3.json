@@ -1,13 +1,13 @@
 {
- "version": "8.9.46",
+ "version": "8.9.47",
  "date": "2026-12-29",
  "notes": [
-  "Detective va Funny Quiz: «O'lchamlar» (rasm, savol matni, taymer, personaj)"
+  "Ovozdan top, Tugmani tanla, This or That: «O'lchamlar»; Tugmani tanla AI takrorsiz"
  ],
- "file": "videora-8.9.46.bin",
- "sig": "Z4Sfxoh68k4IhxGnsAGGJWU3z12M98i4ODrpnSMvkOjfOehbDTLho7NP9rD+jNJ4eP8YNUQnpoWLVgafO15ZGA==",
- "size": 26392761,
- "sha256": "6d7fe0d8e89ddab721be3555ad638e687ca2ab466029e6597dd297ab273988e2",
+ "file": "videora-8.9.47.bin",
+ "sig": "U93TeEy8/7rps1jjs8aGCYPYqXtwpYlvRGpYRdmVBxpxUS9wya8PEUmjVkAsl/nXmTh0G/Bfm3fN3RjYckyTng==",
+ "size": 26399501,
+ "sha256": "cbe551fd1a9769d7783aad37ce217f33ea7320ebbdf8d03321041e0eabf14ebe",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
