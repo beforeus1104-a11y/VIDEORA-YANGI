@@ -1,13 +1,13 @@
 {
- "version": "8.9.50",
+ "version": "8.9.51",
  "date": "2026-12-29",
  "notes": [
-  "Comparison: Vaqt Lentasi va VS Jadval «O'lchamlar»"
+  "Diktor paneli (Matematika, O'z savollaringiz, Farqlisini toping): Google AI Studio va ElevenLabs dastur ichida; yangi yo'nalishlar paketi tez ochiladi"
  ],
- "file": "videora-8.9.50.bin",
- "sig": "sOXZgjA7ApVSeqGSbOjKEJKBA/uITZDI+Gn3hdyL+lASaAS2XLI2n2qtNQEVk24PxrGrALTIvyDr1hxW2qpIUQ==",
- "size": 26408933,
- "sha256": "520d14f6f8ae4823ba3ecee5b352d926c1cdb7833a8c64a06469f642ae0b4e6e",
+ "file": "videora-8.9.51.bin",
+ "sig": "x56+g5q+LgraPdLKrNESqi5yX4tIe637eYu0UON1AjAaA1jWze86hlcR3Af567gfq/eNGSWz6TqT5euKevSbXQ==",
+ "size": 26415266,
+ "sha256": "471e2fc381d2117237c38f8fa1906017c6853ac33b685e611315b8d3d015d55a",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
