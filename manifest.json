@@ -1,13 +1,13 @@
 {
- "version": "8.9.48",
+ "version": "8.9.49",
  "date": "2026-12-29",
  "notes": [
-  "Matematika, O'z savollaringiz, Farqlisini toping: «O'lchamlar»; O'z savollaringiz AI soni va takrorsiz"
+  "Futbol Shorts va Tiles Hop: «O'lchamlar»"
  ],
- "file": "videora-8.9.48.bin",
- "sig": "hZM2qbXhdr8YLhFjEh/h9+xqp4IGVc+Mj0rrR2sX/XDL/hKy58ZEFfpkfxc+z3SMsp7fr0F92pb/cteSFrRHYw==",
- "size": 26404201,
- "sha256": "cc7648ceeb104fe83dc357b598ccd426c4eb7252192d0cf295b0f9d1daee5641",
+ "file": "videora-8.9.49.bin",
+ "sig": "ZV+6t1He9vmRzxz0NXwRtRGCI5WltAUxKeXh64TygLCViIWUDRZ09oco7QevAl5cgQV1ZjypDmN5A+1JCpofHg==",
+ "size": 26406471,
+ "sha256": "d571c862f86f1dcf74d7d5d82de7655471660656e003c3d3e8b124c11c90b326",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
