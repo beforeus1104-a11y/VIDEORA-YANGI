@@ -1,13 +1,13 @@
 {
- "version": "8.9.38",
+ "version": "8.9.39",
  "date": "2026-12-29",
  "notes": [
-  "8.9.38: Rasmga qarab top — ChatGPT/Claude/Gemini/DeepSeek, Pinterest va ovoz (Google AI Studio, ElevenLabs) dastur yarmida (kompyuter 2.9.1); Monster Rasmlar va Flow rasmini qo'yish xatosi tuzatildi"
+  "8.9.39: Google AI Studio ovozi rasmiy API orqali (dastur ichida Google'ga kirish shart emas); Google kirish sahifasi chiqsa — sayt oddiy brauzerda, yuklab olingan ovoz o'zi tushadi (kompyuter 2.9.3)"
  ],
- "file": "videora-8.9.38.bin",
- "sig": "nG6tYHiHQg+V5NS16TAOuLbJQ85Ucmj2PpPOtTFWFeKeE9oxPDg2MbkEzBkqpEwVDmBPj1PS+n2C4MHSbiNt6Q==",
- "size": 26343647,
- "sha256": "422f28698da6c49f95a382e4c216df1060eec0dc470f2b80e30a11dd6fe1b7a9",
+ "file": "videora-8.9.39.bin",
+ "sig": "yPi2t8J3+X6CZTtt7BY4OOAlsxF0enpty2UonYldHVg1GWyZAwCOkio1I+vnBjJhKWWSl2ArxwDngjG7ZAxj0w==",
+ "size": 26349457,
+ "sha256": "21c087fedc9df929884a2c6059382a98c0a98cc919e729b585b5b3359b823232",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
