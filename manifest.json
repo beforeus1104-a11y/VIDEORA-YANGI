@@ -1,13 +1,13 @@
 {
- "version": "8.9.36",
+ "version": "8.9.37",
  "date": "2026-12-29",
  "notes": [
-  "8.9.36: Rasmga qarab top — Videora Pro ko'rinishi (Sozlash · Savollar · Ovoz · Studio); Studio'da Pro fonlar, taymerlar, soatlar, belgilar, stikerlar, o'tish effektlari"
+  "8.9.37: Rasmga qarab top — tugmalar bosilganda o'chib-yonmaydi; tugmalar asl Videora binafsha ko'rinishida"
  ],
- "file": "videora-8.9.36.bin",
- "sig": "aD7MgL8FhsnRT84ME8DN005aWwjr1vkcHXf51HRlE8U64uE6IYXsVGRFh26PThYfGHZY8v7suHHaUwWKfToNKg==",
- "size": 26308843,
- "sha256": "3313d02cf854f7b1e0f81b63d071522b8ac61bc3e206e5d2851780d600af2ade",
+ "file": "videora-8.9.37.bin",
+ "sig": "9K7GwBwAkiQgthn+nAErhbg23Si0KQOE/ZZCrUlFesTcEMgHuYawU24wIgQ1v7vofAu7qFTjKxH2JNLzNDOhpA==",
+ "size": 26310371,
+ "sha256": "f8cb188a39b14d2f6cedb8c312069008a1ea5c207262c6283602ecab00a3387a",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
