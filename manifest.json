@@ -1,13 +1,13 @@
 {
- "version": "8.9.40",
+ "version": "8.9.41",
  "date": "2026-12-29",
  "notes": [
-  "Flow, Google AI Studio, Gemini, DeepSeek, ElevenLabs — Chrome ilova oynasida o'ng yarmida (kompyuter 2.9.4)"
+  "Rasmga qarab top: rasm qidiruvi ro'yxatdan o'tishsiz — birinchi Google rasmlar, keyin Yandex, Pinterest"
  ],
- "file": "videora-8.9.40.bin",
- "sig": "NTjihKrwj/SLjXYgNfv17rzIkKuaQMnC68WWIimZ6UlSpin1fXa749FFUFPxt8BLUlHLJ7jkd26JLUr56+Ru8Q==",
- "size": 26356108,
- "sha256": "c0415e74c234805954988658e1fa7389f8b2f9ba47da435e5823a63a0f7e1d59",
+ "file": "videora-8.9.41.bin",
+ "sig": "CU7Y7G0ZODnyVBQovojMEcJ2stDdA9pHdW+Kn8kv5KYHXuFURr4xC8CYv4/8mI29Ra/K5Utaid/UTGqqefZasg==",
+ "size": 26358304,
+ "sha256": "0be4d76ce406113816441681df8914a9dfe494fed55300867e50e4c251618320",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
