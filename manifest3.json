@@ -1,13 +1,13 @@
 {
- "version": "8.9.51",
- "date": "2026-12-29",
+ "version": "8.9.52",
+ "date": "2026-12-30",
  "notes": [
-  "Diktor paneli (Matematika, O'z savollaringiz, Farqlisini toping): Google AI Studio va ElevenLabs dastur ichida; yangi yo'nalishlar paketi tez ochiladi"
+  "Video yasash: musiqa va effektlar yuklanmasa 25 s dan keyin ularsiz davom etadi — «Ovoz va musiqa yig'ilmoqda 1%» da qotmaydi"
  ],
- "file": "videora-8.9.51.bin",
- "sig": "x56+g5q+LgraPdLKrNESqi5yX4tIe637eYu0UON1AjAaA1jWze86hlcR3Af567gfq/eNGSWz6TqT5euKevSbXQ==",
- "size": 26415266,
- "sha256": "471e2fc381d2117237c38f8fa1906017c6853ac33b685e611315b8d3d015d55a",
+ "file": "videora-8.9.52.bin",
+ "sig": "quYOApynFZ+qbtnaI8BiWGDyjTtphoza41G9bWo5gdW/5Y6rivthnkmjwQUxIM1t3RuZcGS3NgthhbdOOJjWBA==",
+ "size": 26416779,
+ "sha256": "df7307a14ef8603bcdf69a58594ef2389db400182522e60354d3270bea4f4e83",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
