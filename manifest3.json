@@ -1,13 +1,13 @@
 {
- "version": "8.9.52",
- "date": "2026-12-30",
+ "version": "8.9.54",
+ "date": "2027-01-01",
  "notes": [
-  "Video yasash: musiqa va effektlar yuklanmasa 25 s dan keyin ularsiz davom etadi — «Ovoz va musiqa yig'ilmoqda 1%» da qotmaydi"
+  "Telefonda: AI sayti ekranning tepasida, Videora pastida — javob o'zi tushadi; kirill harfli savollar endi o'chib ketmaydi; Flow yordamchisi tuzatildi; video yig'ishda qotib qolsa himoya"
  ],
- "file": "videora-8.9.52.bin",
- "sig": "quYOApynFZ+qbtnaI8BiWGDyjTtphoza41G9bWo5gdW/5Y6rivthnkmjwQUxIM1t3RuZcGS3NgthhbdOOJjWBA==",
- "size": 26416779,
- "sha256": "df7307a14ef8603bcdf69a58594ef2389db400182522e60354d3270bea4f4e83",
+ "file": "videora-8.9.54.bin",
+ "sig": "Pi2/kFe1JtNcYAxAGONObhk42TZjB1U/QPBOiv0pb94y1pYEhg25FHRsoveDP+TAjFaEqrlhj99RbxvyHvSTAg==",
+ "size": 26424492,
+ "sha256": "73bf376af0c2628956be1819b6a6aa851d01f60936656cd60eaa5a5972f3b282",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
