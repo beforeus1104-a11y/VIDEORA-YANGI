@@ -1,13 +1,13 @@
 {
- "version": "8.9.54",
+ "version": "8.9.56",
  "date": "2027-01-01",
  "notes": [
-  "Telefonda: AI sayti ekranning tepasida, Videora pastida — javob o'zi tushadi; kirill harfli savollar endi o'chib ketmaydi; Flow yordamchisi tuzatildi; video yig'ishda qotib qolsa himoya"
+  "Telefonda dastur ichida: rasm qidirish (Google · Yandex · Pinterest), ElevenLabs va AI Studio ovozi («Ovozni olish»); AI javobidagi savollar to'liq olinadi"
  ],
- "file": "videora-8.9.54.bin",
- "sig": "Pi2/kFe1JtNcYAxAGONObhk42TZjB1U/QPBOiv0pb94y1pYEhg25FHRsoveDP+TAjFaEqrlhj99RbxvyHvSTAg==",
- "size": 26424492,
- "sha256": "73bf376af0c2628956be1819b6a6aa851d01f60936656cd60eaa5a5972f3b282",
+ "file": "videora-8.9.56.bin",
+ "sig": "TxI37MXJU7eCI7KdVh7SqgZCNNdNeLRMqD+cnOYDXZMA4kpCiQ5OSSd10Eyp+ykQeWg3dXtzlPUlC4nccBnMFA==",
+ "size": 26437140,
+ "sha256": "7ee1579c70113113ee7d5fa2992f276164449346e37bb1d15cccc9145d712200",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
