@@ -1,13 +1,13 @@
 {
- "version": "8.9.56",
+ "version": "8.9.57",
  "date": "2027-01-01",
  "notes": [
-  "Telefonda dastur ichida: rasm qidirish (Google · Yandex · Pinterest), ElevenLabs va AI Studio ovozi («Ovozni olish»); AI javobidagi savollar to'liq olinadi"
+  "Evolyutsiya, Noto'g'ri boshlar, Size Shorts ~1 soniyada ochiladi: yopilganda o'chirilmaydi, kompyuterda oldindan yuklanadi, paket hajmi 2 barobar kichik"
  ],
- "file": "videora-8.9.56.bin",
- "sig": "TxI37MXJU7eCI7KdVh7SqgZCNNdNeLRMqD+cnOYDXZMA4kpCiQ5OSSd10Eyp+ykQeWg3dXtzlPUlC4nccBnMFA==",
- "size": 26437140,
- "sha256": "7ee1579c70113113ee7d5fa2992f276164449346e37bb1d15cccc9145d712200",
+ "file": "videora-8.9.57.bin",
+ "sig": "0AChEAiO73sr3sz8fX9oSkxfIBXFPak+lu5z/oYEbP1yIqoQROOkuxwpKP9Xl9RCP2O1R6C3S1rZVdEVV1jVtQ==",
+ "size": 26440340,
+ "sha256": "185af4a11d50ca51195fc1fd14ee8fcbb05f61740e6c5dc915df5ff0238ea113",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
