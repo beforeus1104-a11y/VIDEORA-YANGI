@@ -1,13 +1,13 @@
 {
- "version": "8.9.57",
- "date": "2027-01-01",
+ "version": "8.9.58",
+ "date": "2027-01-02",
  "notes": [
-  "Evolyutsiya, Noto'g'ri boshlar, Size Shorts ~1 soniyada ochiladi: yopilganda o'chirilmaydi, kompyuterda oldindan yuklanadi, paket hajmi 2 barobar kichik"
+  "Telefonda silliq: tugmalar birinchi bosishda ishlaydi (matn yozgandan keyin ham); telefonda qor animatsiyasi o'chirildi, banner harakatsiz"
  ],
- "file": "videora-8.9.57.bin",
- "sig": "0AChEAiO73sr3sz8fX9oSkxfIBXFPak+lu5z/oYEbP1yIqoQROOkuxwpKP9Xl9RCP2O1R6C3S1rZVdEVV1jVtQ==",
- "size": 26440340,
- "sha256": "185af4a11d50ca51195fc1fd14ee8fcbb05f61740e6c5dc915df5ff0238ea113",
+ "file": "videora-8.9.58.bin",
+ "sig": "48gJcN4AdXqLdJRc19snNz1jHJPfRG0/FbElO2BxXfjam1r+30jC8vtsWXGklBoFsEhJU7N1DlfbB1RmBit9kg==",
+ "size": 26443664,
+ "sha256": "8bbfb9b48ef021bf7bcd81b30c04fd43dbafa1f34641041dbe2ba5959c357dd3",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
