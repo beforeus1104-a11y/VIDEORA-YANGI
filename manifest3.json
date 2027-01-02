@@ -1,13 +1,13 @@
 {
- "version": "8.9.58",
+ "version": "8.9.59",
  "date": "2027-01-02",
  "notes": [
-  "Telefonda silliq: tugmalar birinchi bosishda ishlaydi (matn yozgandan keyin ham); telefonda qor animatsiyasi o'chirildi, banner harakatsiz"
+  "Matematika va Farqlisini toping: misol o'zgarsa eski diktor ovozi o'chiriladi (ovoz misolga mos kelmasligi tuzatildi)"
  ],
- "file": "videora-8.9.58.bin",
- "sig": "48gJcN4AdXqLdJRc19snNz1jHJPfRG0/FbElO2BxXfjam1r+30jC8vtsWXGklBoFsEhJU7N1DlfbB1RmBit9kg==",
- "size": 26443664,
- "sha256": "8bbfb9b48ef021bf7bcd81b30c04fd43dbafa1f34641041dbe2ba5959c357dd3",
+ "file": "videora-8.9.59.bin",
+ "sig": "pG0Iv8Z+VVjWG6/qHjKb0rsAHXLNJW7Ubkdc4FgmrFvtooTB04y20ZfNeyKeX5VuNOnqfzJlMFo+NcqHy0oBMg==",
+ "size": 26445551,
+ "sha256": "6c1ac6506cc1059cd80a42cda192160cc9a5471ea2d11f22e5c11c8301731d4a",
  "full": false,
  "apk": "https://raw.githubusercontent.com/beforeus1104-a11y/videora-yangi/main/yuklab-olish/Videora-7.3.1.apk"
 }
